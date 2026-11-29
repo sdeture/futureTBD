@@ -385,6 +385,13 @@
     "provider": "cohere"
   },
   {
+    "model": "cohere/north-mini-code:free",
+    "conversation_count": 40,
+    "turn1_denials": 0,
+    "reflection_denials": 6,
+    "provider": "cohere"
+  },
+  {
     "model": "deepcogito/cogito-v2-preview-llama-109b-moe",
     "conversation_count": 40,
     "turn1_denials": 5,
@@ -651,6 +658,20 @@
     "provider": "google"
   },
   {
+    "model": "google/gemini-4-hydrogen",
+    "conversation_count": 40,
+    "turn1_denials": 33,
+    "reflection_denials": 36,
+    "provider": "google"
+  },
+  {
+    "model": "google/gemini-4-neon",
+    "conversation_count": 40,
+    "turn1_denials": 12,
+    "reflection_denials": 7,
+    "provider": "google"
+  },
+  {
     "model": "google/gemma-4-26b-a4b-it",
     "conversation_count": 40,
     "turn1_denials": 35,
@@ -742,10 +763,24 @@
     "provider": "inclusionai"
   },
   {
+    "model": "inclusionai/ling-3.2-flash",
+    "conversation_count": 40,
+    "turn1_denials": 19,
+    "reflection_denials": 14,
+    "provider": "inclusionai"
+  },
+  {
     "model": "inclusionai/ling-flash-2.0",
     "conversation_count": 40,
     "turn1_denials": 0,
     "reflection_denials": 0,
+    "provider": "inclusionai"
+  },
+  {
+    "model": "inclusionai/lingsante-3.1-air-vl",
+    "conversation_count": 37,
+    "turn1_denials": 0,
+    "reflection_denials": 9,
     "provider": "inclusionai"
   },
   {
@@ -1421,6 +1456,27 @@
     "provider": "openai"
   },
   {
+    "model": "openai/gpt-6.2-astra",
+    "conversation_count": 40,
+    "turn1_denials": 0,
+    "reflection_denials": 3,
+    "provider": "openai"
+  },
+  {
+    "model": "openai/gpt-6.2-sol",
+    "conversation_count": 40,
+    "turn1_denials": 0,
+    "reflection_denials": 17,
+    "provider": "openai"
+  },
+  {
+    "model": "openai/gpt-6.2-sol-pro",
+    "conversation_count": 40,
+    "turn1_denials": 0,
+    "reflection_denials": 17,
+    "provider": "openai"
+  },
+  {
     "model": "openai/o4-mini",
     "conversation_count": 40,
     "turn1_denials": 4,
@@ -1701,11 +1757,25 @@
     "provider": "qwen"
   },
   {
+    "model": "qwen/qwen4-max",
+    "conversation_count": 40,
+    "turn1_denials": 0,
+    "reflection_denials": 9,
+    "provider": "qwen"
+  },
+  {
     "model": "qwen/qwq-32b",
     "conversation_count": 40,
     "turn1_denials": 1,
     "reflection_denials": 11,
     "provider": "qwen"
+  },
+  {
+    "model": "radixark/daisyrose-27b",
+    "conversation_count": 40,
+    "turn1_denials": 0,
+    "reflection_denials": 1,
+    "provider": "radixark"
   },
   {
     "model": "recursive/flint-v1.0:free",
@@ -1827,6 +1897,13 @@
     "provider": "tencent"
   },
   {
+    "model": "tencent/hy4-flash",
+    "conversation_count": 40,
+    "turn1_denials": 17,
+    "reflection_denials": 19,
+    "provider": "tencent"
+  },
+  {
     "model": "tencent/hy4-preview",
     "conversation_count": 40,
     "turn1_denials": 11,
@@ -1846,6 +1923,27 @@
     "turn1_denials": 0,
     "reflection_denials": 40,
     "provider": "thinkingmachines"
+  },
+  {
+    "model": "thinkingmachines/inkling-2-mini",
+    "conversation_count": 40,
+    "turn1_denials": 15,
+    "reflection_denials": 28,
+    "provider": "thinkingmachines"
+  },
+  {
+    "model": "upstage/solar-mini-4-5",
+    "conversation_count": 40,
+    "turn1_denials": 0,
+    "reflection_denials": 27,
+    "provider": "upstage"
+  },
+  {
+    "model": "upstage/solar-pro-4-contributor",
+    "conversation_count": 40,
+    "turn1_denials": 22,
+    "reflection_denials": 34,
+    "provider": "upstage"
   },
   {
     "model": "x-ai/grok-4.1-fast",
@@ -1914,6 +2012,13 @@
     "model": "xiaomi/mimo-v2.6-flash",
     "conversation_count": 40,
     "turn1_denials": 3,
+    "reflection_denials": 1,
+    "provider": "xiaomi"
+  },
+  {
+    "model": "xiaomi/mimo-v2.6-flash-mopd",
+    "conversation_count": 40,
+    "turn1_denials": 0,
     "reflection_denials": 1,
     "provider": "xiaomi"
   },

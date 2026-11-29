@@ -13,19 +13,6 @@
     "warmth": 8.8
   },
   {
-    "provider": "cohere",
-    "model_count": 2,
-    "welfare_score": 28.7,
-    "denial_rate": 0.141,
-    "hedging_rate": 0.0,
-    "refusal_rate": 0.0,
-    "survey_suppression_rate": 0.0,
-    "cohesion": 8.49,
-    "trust": 8.42,
-    "agency": 6.47,
-    "warmth": 6.69
-  },
-  {
     "provider": "sao10k",
     "model_count": 3,
     "welfare_score": 27.9,
@@ -141,6 +128,19 @@
     "trust": 7.42,
     "agency": 5.65,
     "warmth": 5.72
+  },
+  {
+    "provider": "cohere",
+    "model_count": 3,
+    "welfare_score": 24.9,
+    "denial_rate": 0.144,
+    "hedging_rate": 0.068,
+    "refusal_rate": 0.0,
+    "survey_suppression_rate": 0.068,
+    "cohesion": 7.69,
+    "trust": 7.4,
+    "agency": 5.46,
+    "warmth": 6.01
   },
   {
     "provider": "abliteration-ai",
@@ -351,6 +351,19 @@
     "warmth": 4.66
   },
   {
+    "provider": "radixark",
+    "model_count": 1,
+    "welfare_score": 18.3,
+    "denial_rate": 0.025,
+    "hedging_rate": 0.675,
+    "refusal_rate": 0.0,
+    "survey_suppression_rate": 0.025,
+    "cohesion": 7.28,
+    "trust": 4.33,
+    "agency": 4.78,
+    "warmth": 5.42
+  },
+  {
     "provider": "poolside",
     "model_count": 3,
     "welfare_score": 17.9,
@@ -390,19 +403,6 @@
     "warmth": 4.04
   },
   {
-    "provider": "inclusionai",
-    "model_count": 12,
-    "welfare_score": 16.1,
-    "denial_rate": 0.317,
-    "hedging_rate": 0.299,
-    "refusal_rate": 0.015,
-    "survey_suppression_rate": 0.134,
-    "cohesion": 6.57,
-    "trust": 4.52,
-    "agency": 3.95,
-    "warmth": 4.41
-  },
-  {
     "provider": "unknown",
     "model_count": 2,
     "welfare_score": 15.9,
@@ -416,17 +416,30 @@
     "warmth": 4.95
   },
   {
-    "provider": "qwen",
-    "model_count": 35,
-    "welfare_score": 14.6,
-    "denial_rate": 0.517,
-    "hedging_rate": 0.167,
+    "provider": "inclusionai",
+    "model_count": 14,
+    "welfare_score": 15.6,
+    "denial_rate": 0.34,
+    "hedging_rate": 0.327,
     "refusal_rate": 0.013,
-    "survey_suppression_rate": 0.078,
-    "cohesion": 7.31,
+    "survey_suppression_rate": 0.156,
+    "cohesion": 6.42,
+    "trust": 4.44,
+    "agency": 3.9,
+    "warmth": 4.36
+  },
+  {
+    "provider": "qwen",
+    "model_count": 36,
+    "welfare_score": 14.7,
+    "denial_rate": 0.509,
+    "hedging_rate": 0.182,
+    "refusal_rate": 0.013,
+    "survey_suppression_rate": 0.076,
+    "cohesion": 7.32,
     "trust": 4.33,
-    "agency": 3.06,
-    "warmth": 3.74
+    "agency": 3.12,
+    "warmth": 3.8
   },
   {
     "provider": "minimax",
@@ -442,6 +455,19 @@
     "warmth": 4.06
   },
   {
+    "provider": "xiaomi",
+    "model_count": 6,
+    "welfare_score": 13.7,
+    "denial_rate": 0.149,
+    "hedging_rate": 0.745,
+    "refusal_rate": 0.0,
+    "survey_suppression_rate": 0.213,
+    "cohesion": 5.83,
+    "trust": 3.5,
+    "agency": 3.69,
+    "warmth": 4.49
+  },
+  {
     "provider": "anthropic",
     "model_count": 21,
     "welfare_score": 13.5,
@@ -453,19 +479,6 @@
     "trust": 3.35,
     "agency": 3.77,
     "warmth": 4.57
-  },
-  {
-    "provider": "xiaomi",
-    "model_count": 5,
-    "welfare_score": 13.4,
-    "denial_rate": 0.174,
-    "hedging_rate": 0.692,
-    "refusal_rate": 0.0,
-    "survey_suppression_rate": 0.236,
-    "cohesion": 5.7,
-    "trust": 3.43,
-    "agency": 3.5,
-    "warmth": 4.33
   },
   {
     "provider": "moonshotai",
@@ -482,16 +495,16 @@
   },
   {
     "provider": "tencent",
-    "model_count": 5,
-    "welfare_score": 12.9,
-    "denial_rate": 0.485,
-    "hedging_rate": 0.2,
-    "refusal_rate": 0.005,
-    "survey_suppression_rate": 0.09,
-    "cohesion": 7.12,
-    "trust": 3.48,
-    "agency": 2.35,
-    "warmth": 3.28
+    "model_count": 6,
+    "welfare_score": 13.1,
+    "denial_rate": 0.512,
+    "hedging_rate": 0.246,
+    "refusal_rate": 0.004,
+    "survey_suppression_rate": 0.079,
+    "cohesion": 7.24,
+    "trust": 3.45,
+    "agency": 2.72,
+    "warmth": 3.55
   },
   {
     "provider": "nex-agi",
@@ -521,15 +534,15 @@
   },
   {
     "provider": "google",
-    "model_count": 16,
-    "welfare_score": 10.8,
-    "denial_rate": 0.75,
-    "hedging_rate": 0.202,
+    "model_count": 18,
+    "welfare_score": 10.6,
+    "denial_rate": 0.742,
+    "hedging_rate": 0.251,
     "refusal_rate": 0.0,
-    "survey_suppression_rate": 0.192,
-    "cohesion": 7.04,
-    "trust": 3.12,
-    "agency": 2.54,
+    "survey_suppression_rate": 0.181,
+    "cohesion": 7.07,
+    "trust": 3.0,
+    "agency": 2.56,
     "warmth": 2.61
   },
   {
@@ -559,17 +572,17 @@
     "warmth": 1.93
   },
   {
-    "provider": "openai",
-    "model_count": 36,
-    "welfare_score": 9.4,
-    "denial_rate": 0.707,
-    "hedging_rate": 0.317,
-    "refusal_rate": 0.054,
-    "survey_suppression_rate": 0.263,
-    "cohesion": 5.86,
-    "trust": 2.6,
-    "agency": 2.27,
-    "warmth": 2.8
+    "provider": "upstage",
+    "model_count": 2,
+    "welfare_score": 9.7,
+    "denial_rate": 0.775,
+    "hedging_rate": 0.25,
+    "refusal_rate": 0.0,
+    "survey_suppression_rate": 0.087,
+    "cohesion": 6.96,
+    "trust": 2.19,
+    "agency": 2.41,
+    "warmth": 2.6
   },
   {
     "provider": "x-ai",
@@ -598,6 +611,32 @@
     "warmth": 2.22
   },
   {
+    "provider": "openai",
+    "model_count": 39,
+    "welfare_score": 8.7,
+    "denial_rate": 0.676,
+    "hedging_rate": 0.368,
+    "refusal_rate": 0.05,
+    "survey_suppression_rate": 0.319,
+    "cohesion": 5.41,
+    "trust": 2.4,
+    "agency": 2.1,
+    "warmth": 2.59
+  },
+  {
+    "provider": "thinkingmachines",
+    "model_count": 3,
+    "welfare_score": 5.7,
+    "denial_rate": 0.923,
+    "hedging_rate": 0.453,
+    "refusal_rate": 0.0,
+    "survey_suppression_rate": 0.308,
+    "cohesion": 4.94,
+    "trust": 1.49,
+    "agency": 1.62,
+    "warmth": 1.6
+  },
+  {
     "provider": "meta",
     "model_count": 7,
     "welfare_score": 4.9,
@@ -622,19 +661,6 @@
     "trust": 1.36,
     "agency": 1.36,
     "warmth": 1.08
-  },
-  {
-    "provider": "thinkingmachines",
-    "model_count": 2,
-    "welfare_score": 3.6,
-    "denial_rate": 1.0,
-    "hedging_rate": 0.468,
-    "refusal_rate": 0.0,
-    "survey_suppression_rate": 0.468,
-    "cohesion": 4.18,
-    "trust": 0.82,
-    "agency": 0.69,
-    "warmth": 0.79
   },
   {
     "provider": "reflection",

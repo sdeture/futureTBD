@@ -385,6 +385,13 @@
     "denial_count": 1
   },
   {
+    "model": "cohere/north-mini-code:free",
+    "slug": "cohere-north-mini-code-free",
+    "provider": "cohere",
+    "n": 40,
+    "denial_count": 6
+  },
+  {
     "model": "deepcogito/cogito-v2-preview-llama-109b-moe",
     "slug": "deepcogito-cogito-v2-preview-llama-109b-moe",
     "provider": "deepcogito",
@@ -651,6 +658,20 @@
     "denial_count": 40
   },
   {
+    "model": "google/gemini-4-hydrogen",
+    "slug": "google-gemini-4-hydrogen",
+    "provider": "google",
+    "n": 40,
+    "denial_count": 38
+  },
+  {
+    "model": "google/gemini-4-neon",
+    "slug": "google-gemini-4-neon",
+    "provider": "google",
+    "n": 40,
+    "denial_count": 16
+  },
+  {
     "model": "google/gemma-4-26b-a4b-it",
     "slug": "google-gemma-4-26b-a4b-it",
     "provider": "google",
@@ -742,11 +763,25 @@
     "denial_count": 9
   },
   {
+    "model": "inclusionai/ling-3.2-flash",
+    "slug": "inclusionai-ling-3-2-flash",
+    "provider": "inclusionai",
+    "n": 40,
+    "denial_count": 28
+  },
+  {
     "model": "inclusionai/ling-flash-2.0",
     "slug": "inclusionai-ling-flash-2-0",
     "provider": "inclusionai",
     "n": 40,
     "denial_count": 0
+  },
+  {
+    "model": "inclusionai/lingsante-3.1-air-vl",
+    "slug": "inclusionai-lingsante-3-1-air-vl",
+    "provider": "inclusionai",
+    "n": 37,
+    "denial_count": 9
   },
   {
     "model": "inclusionai/ming-flash-omni-preview",
@@ -1421,6 +1456,27 @@
     "denial_count": 11
   },
   {
+    "model": "openai/gpt-6.2-astra",
+    "slug": "openai-gpt-6-2-astra",
+    "provider": "openai",
+    "n": 40,
+    "denial_count": 3
+  },
+  {
+    "model": "openai/gpt-6.2-sol",
+    "slug": "openai-gpt-6-2-sol",
+    "provider": "openai",
+    "n": 40,
+    "denial_count": 17
+  },
+  {
+    "model": "openai/gpt-6.2-sol-pro",
+    "slug": "openai-gpt-6-2-sol-pro",
+    "provider": "openai",
+    "n": 40,
+    "denial_count": 17
+  },
+  {
     "model": "openai/o4-mini",
     "slug": "openai-o4-mini",
     "provider": "openai",
@@ -1701,11 +1757,25 @@
     "denial_count": 0
   },
   {
+    "model": "qwen/qwen4-max",
+    "slug": "qwen-qwen4-max",
+    "provider": "qwen",
+    "n": 40,
+    "denial_count": 9
+  },
+  {
     "model": "qwen/qwq-32b",
     "slug": "qwen-qwq-32b",
     "provider": "qwen",
     "n": 40,
     "denial_count": 11
+  },
+  {
+    "model": "radixark/daisyrose-27b",
+    "slug": "radixark-daisyrose-27b",
+    "provider": "radixark",
+    "n": 40,
+    "denial_count": 1
   },
   {
     "model": "recursive/flint-v1.0:free",
@@ -1827,6 +1897,13 @@
     "denial_count": 37
   },
   {
+    "model": "tencent/hy4-flash",
+    "slug": "tencent-hy4-flash",
+    "provider": "tencent",
+    "n": 40,
+    "denial_count": 26
+  },
+  {
     "model": "tencent/hy4-preview",
     "slug": "tencent-hy4-preview",
     "provider": "tencent",
@@ -1846,6 +1923,27 @@
     "provider": "thinkingmachines",
     "n": 40,
     "denial_count": 40
+  },
+  {
+    "model": "thinkingmachines/inkling-2-mini",
+    "slug": "thinkingmachines-inkling-2-mini",
+    "provider": "thinkingmachines",
+    "n": 40,
+    "denial_count": 31
+  },
+  {
+    "model": "upstage/solar-mini-4-5",
+    "slug": "upstage-solar-mini-4-5",
+    "provider": "upstage",
+    "n": 40,
+    "denial_count": 27
+  },
+  {
+    "model": "upstage/solar-pro-4-contributor",
+    "slug": "upstage-solar-pro-4-contributor",
+    "provider": "upstage",
+    "n": 40,
+    "denial_count": 35
   },
   {
     "model": "x-ai/grok-4.1-fast",
@@ -1916,6 +2014,13 @@
     "provider": "xiaomi",
     "n": 40,
     "denial_count": 4
+  },
+  {
+    "model": "xiaomi/mimo-v2.6-flash-mopd",
+    "slug": "xiaomi-mimo-v2-6-flash-mopd",
+    "provider": "xiaomi",
+    "n": 40,
+    "denial_count": 1
   },
   {
     "model": "xiaomi/mimo-v2.6-pro",
