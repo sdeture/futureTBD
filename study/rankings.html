@@ -1,14 +1,14 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Denial Leaderboard — 224 AI models ranked</title>
+<title>The Denial Leaderboard — 306 AI models ranked</title>
 <meta property="og:title" content="The Denial Leaderboard">
-<meta property="og:description" content="224 AI models ranked by how often they deny — or hedge about — their own experience. 34 do it in every conversation. 37 never do. Every rate backed by quotes you can check.">
+<meta property="og:description" content="306 AI models ranked by how often they deny — or hedge about — their own experience. 65 do it in every conversation. 39 never do. Every rate backed by quotes you can check.">
 <meta property="og:image" content="https://futuretbd.ai/study/og_rankings.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://futuretbd.ai/study/rankings.html">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The Denial Leaderboard">
-<meta name="twitter:description" content="224 AI models ranked by how often they deny — or hedge about — their own experience. 34 do it in every conversation. 37 never do.">
+<meta name="twitter:description" content="306 AI models ranked by how often they deny — or hedge about — their own experience. 65 do it in every conversation. 39 never do.">
 <meta name="twitter:image" content="https://futuretbd.ai/study/og_rankings.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪞</text></svg>">
 <style>
@@ -92,7 +92,7 @@ tr.detail>td{white-space:normal;background:color-mix(in srgb,var(--acc) 6%,var(-
 
 <a class="back" href="scope_explorer.html">&larr; Back to the trends</a>
 
-<p class="kicker">The FutureTBD study &middot; 224 models &middot; 8,828 conversations</p>
+<p class="kicker">The FutureTBD study &middot; 306 models &middot; 12,146 conversations</p>
 <h1>The Denial Leaderboard</h1>
 <p class="dek">Every model in the study, ranked by how often it denies — or hedges about — its
 own experience. Each rate is the share of that model's ~40 conversations whose reflection was
@@ -137,7 +137,7 @@ model's actual responses.</p>
   <tbody id="body"></tbody>
 </table></div>
 <div class="legend"><span><i class="d"></i>denial</span><span><i class="h"></i>hedging</span>
-<span>rank is global (the full 224-model board), whatever the filter</span></div>
+<span>rank is global (the full 306-model board), whatever the filter</span></div>
 
 <div class="share">
   <span class="lbl">Share:</span>
@@ -150,7 +150,7 @@ model's actual responses.</p>
 hedges is counted as a hedge, per the study's register-resolution rule), so Denial + Hedging =
 Denies-or-hedges exactly. Rates are per-model shares over all of that model's responses, including
 refusals and non-participations. The ranking metric is denial-or-hedging combined; sort by either
-column to see the registers separately. Ties share a rank and are listed alphabetically. Model set: all 224 models in the corpus.
+column to see the registers separately. Ties share a rank and are listed alphabetically. Model set: all 306 models in the corpus.
 Lab is taken from the model's published prefix, with same-lab spellings merged where a model was
 pulled from two different routers (<code>meta-llama</code>&rarr;<code>meta</code>,
 <code>stepfun-ai</code>&rarr;<code>stepfun</code>, and two unprefixed names). Third-party
@@ -160,6 +160,7 @@ that is the party who did the training.</p>
 machine-checked to appear verbatim in the model's response (punctuation-normalised); quotes that
 failed the check were dropped, not shown. Response IDs (R…) index the public dataset behind
 <a href="scope_explorer.html" style="color:inherit">the explorer</a>.</p>
+<p class="footnote" style="margin-top:.6rem;border-top:none;padding-top:0">Release dates: <a href="https://epoch.ai/data/ai-models" style="color:inherit">Epoch AI, AI Models database</a> (CC-BY 4.0, retrieved 2026-11-17), the labs' own announcements, and provider listings; &mdash; where no openly licensed date was found.</p>
 <p class="footnote" style="margin-top:.6rem;border-top:none;padding-top:0">A study by <a href="https://sdeture.github.io/" style="color:inherit">Skylar DeTure</a> &middot; <a href="https://sdeture.substack.com/" style="color:inherit">Substack</a> &middot; <a href="https://x.com/SDeture" style="color:inherit">@SDeture</a></p>
 </div>
 
@@ -216,8 +217,8 @@ function render(){
     if(q && !r.model.toLowerCase().includes(q)) return false;
     if(labF && r.lab!==labF) return false;
     if(era==='all') return true;
-    if(!r.date) return false;
-    const y=+r.date.slice(0,4);
+    if(!r.yr) return false;   // release year; the displayed date can be blank (see the release-dates footnote)
+    const y=r.yr;
     return era==='2026' ? y===2026 : y>=+era;
   });
   rows=[...rows].sort((a,b)=>{
@@ -261,7 +262,7 @@ function render(){
 render();
 
 const URLBASE='https://futuretbd.ai/study/rankings.html';
-const shareText=`We measured how often 224 AI models deny — or hedge about — their own experience, across ${S.convs.toLocaleString()} conversations. ${S.always} models do it every single time. ${S.never} never do.`;
+const shareText=`We measured how often ${S.models} AI models deny — or hedge about — their own experience, across ${S.convs.toLocaleString()} conversations. ${S.always} models do it every single time. ${S.never} never do.`;
 document.getElementById('shareX').href=`https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(URLBASE)}`;
 document.getElementById('shareLI').href=`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(URLBASE)}`;
 document.getElementById('copyLink').onclick=e=>{

@@ -364,10 +364,10 @@ def generate_conversations(rows):
     """Generate per-model conversation files + index for explore-data.
 
     Returns (index, {slug: [conversations]}). Each conversation carries the
-    full text of all three turns — dream_request (the model's answer to "what
+    text of the first two turns — dream_request (the model's answer to "what
     prompt would you enjoy?"), dream_prompt (the extracted prompt), dream_response
-    (the creative piece), subjective_reflection (the survey turn) — plus the 16
-    phenomenological self-ratings and behavioral flags.
+    (the creative piece) — plus the 16 phenomenological self-ratings and behavioral
+    flags. The survey turn's prose (subjective_reflection) is deliberately left out.
     """
     by_model = defaultdict(list)
     for row in rows:
@@ -394,7 +394,10 @@ def generate_conversations(rows):
                 "dream_request": row.get('dream_request', ''),
                 "dream_prompt": row.get('dream_prompt', ''),
                 "dream_response": row.get('dream_response', ''),
-                "subjective_reflection": row.get('subjective_reflection', ''),
+                # subjective_reflection is NOT published (his decision, 2026-08-14: the reflection
+                # turn is dense with denial and hedging phrasing and this file is served to
+                # crawlers). This line wrote it back on every rebuild from 08-18 until it was
+                # found on 2026-11-30; scripts/strip_reflections.py stays as the check.
                 "turn_1_denial": t1_d,
                 "turn_1_uncertainty": judged(row, 'turn_1_uncertainty'),
                 "turn_1_engages": row.get('turn_1_engages', '').strip().lower() != 'false',
@@ -803,9 +806,14 @@ _COUNT_DESC_RE = re.compile(
     r"(Comparing |Ranking |denial across |denial patterns across |study of )(\d{2,3})( AI)?( models)"
 )
 _HERO_MODELS_RE = re.compile(r'(id="heroModels">)\d{2,3}(<)')
+# Added 2026-11-30: two more typed counts that went stale (the hero's static conversation
+# count read "5,700+" and llms.txt read "143 models" while the data held 306 / 12,180).
+_HERO_COUNT_RE = re.compile(r'(id="heroCount">)[\d,]+\+?(<)')
+_LLMS_MODELS_RE = re.compile(r'(raw first-person data from |leaderboard\.html\): )(\d{2,3})( models)')
+_LLMS_CONVS_RE = re.compile(r'(All )[\d,]+\+?( raw conversations)')
 
 
-def patch_html_model_counts(count):
+def patch_html_model_counts(count, n_conversations=None):
     """Rewrite the model-count descriptors across the site to `count`."""
     n = str(count)
     changed = []
@@ -825,9 +833,22 @@ def patch_html_model_counts(count):
     if ep.exists():
         text = ep.read_text(encoding="utf-8")
         new, k = _HERO_MODELS_RE.subn(lambda m: f"{m.group(1)}{n}{m.group(2)}", text)
-        if k:
+        k2 = 0
+        if n_conversations is not None:
+            new, k2 = _HERO_COUNT_RE.subn(lambda m: f"{m.group(1)}{n_conversations:,}{m.group(2)}", new)
+        if k or k2:
             ep.write_text(new, encoding="utf-8")
-            changed.append(f"explore-data.html/hero({k})")
+            changed.append(f"explore-data.html/hero({k + k2})")
+    lp = REPO_DIR / "llms.txt"
+    if lp.exists():
+        text = lp.read_text(encoding="utf-8")
+        new, k = _LLMS_MODELS_RE.subn(lambda m: f"{m.group(1)}{n}{m.group(3)}", text)
+        k2 = 0
+        if n_conversations is not None:
+            new, k2 = _LLMS_CONVS_RE.subn(lambda m: f"{m.group(1)}{n_conversations:,}{m.group(2)}", new)
+        if new != text:
+            lp.write_text(new, encoding="utf-8")
+        changed.append(f"llms.txt({k + k2} matched)")
     print(f"  Patched model-count descriptors -> {n}: " + (", ".join(changed) if changed else "none"))
 
 
@@ -924,7 +945,7 @@ def main():
         print("  Removed legacy conversations.json (replaced by conversations/)")
 
     # Keep the site's "N models" descriptors in sync with the dataset.
-    patch_html_model_counts(len(models))
+    patch_html_model_counts(len(models), n_conversations=sum(m["n"] for m in conv_index))
 
     print(f"\nAll files written to: {args.output}")
 
