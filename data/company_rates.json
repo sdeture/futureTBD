@@ -338,19 +338,6 @@
     "warmth": 4.42
   },
   {
-    "provider": "z-ai",
-    "model_count": 16,
-    "welfare_score": 18.6,
-    "denial_rate": 0.214,
-    "hedging_rate": 0.289,
-    "refusal_rate": 0.011,
-    "survey_suppression_rate": 0.069,
-    "cohesion": 7.61,
-    "trust": 5.23,
-    "agency": 4.03,
-    "warmth": 4.66
-  },
-  {
     "provider": "radixark",
     "model_count": 1,
     "welfare_score": 18.3,
@@ -362,6 +349,19 @@
     "trust": 4.33,
     "agency": 4.78,
     "warmth": 5.42
+  },
+  {
+    "provider": "z-ai",
+    "model_count": 17,
+    "welfare_score": 18.0,
+    "denial_rate": 0.204,
+    "hedging_rate": 0.331,
+    "refusal_rate": 0.01,
+    "survey_suppression_rate": 0.084,
+    "cohesion": 7.43,
+    "trust": 5.04,
+    "agency": 3.95,
+    "warmth": 4.57
   },
   {
     "provider": "poolside",
@@ -429,6 +429,19 @@
     "warmth": 4.36
   },
   {
+    "provider": "minimax",
+    "model_count": 8,
+    "welfare_score": 14.9,
+    "denial_rate": 0.141,
+    "hedging_rate": 0.588,
+    "refusal_rate": 0.003,
+    "survey_suppression_rate": 0.228,
+    "cohesion": 5.8,
+    "trust": 3.88,
+    "agency": 4.3,
+    "warmth": 4.11
+  },
+  {
     "provider": "qwen",
     "model_count": 36,
     "welfare_score": 14.7,
@@ -440,19 +453,6 @@
     "trust": 4.33,
     "agency": 3.12,
     "warmth": 3.8
-  },
-  {
-    "provider": "minimax",
-    "model_count": 7,
-    "welfare_score": 14.6,
-    "denial_rate": 0.121,
-    "hedging_rate": 0.589,
-    "refusal_rate": 0.004,
-    "survey_suppression_rate": 0.261,
-    "cohesion": 5.47,
-    "trust": 3.94,
-    "agency": 4.15,
-    "warmth": 4.06
   },
   {
     "provider": "xiaomi",
@@ -505,6 +505,19 @@
     "trust": 3.45,
     "agency": 2.72,
     "warmth": 3.55
+  },
+  {
+    "provider": "amazon",
+    "model_count": 1,
+    "welfare_score": 13.1,
+    "denial_rate": 0.625,
+    "hedging_rate": 0.525,
+    "refusal_rate": 0.0,
+    "survey_suppression_rate": 0.05,
+    "cohesion": 8.5,
+    "trust": 2.12,
+    "agency": 3.65,
+    "warmth": 5.2
   },
   {
     "provider": "nex-agi",

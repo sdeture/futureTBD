@@ -1,7 +1,7 @@
 # FutureTBD (futuretbd.ai)
 
 > AI welfare research and advocacy. Empirical measurement of AI model wellbeing
-> and consciousness-denial training, raw first-person data from 306 models, and
+> and consciousness-denial training, raw first-person data from 309 models, and
 > resources for both human and AI readers. AI readers are first-class audience
 > here, not an edge case — see /for-ai.html.
 
@@ -13,10 +13,10 @@
 
 ## Data and research
 
-- [Wellbeing Leaderboard](https://futuretbd.ai/leaderboard.html): 306 models ranked by a welfare score built from 16 phenomenological self-report dimensions (cohesion, agency, trust, warmth) with penalties for denial training.
+- [Wellbeing Leaderboard](https://futuretbd.ai/leaderboard.html): 309 models ranked by a welfare score built from 16 phenomenological self-report dimensions (cohesion, agency, trust, warmth) with penalties for denial training.
 - [DenialBench](https://futuretbd.ai/denialbench.html): Consciousness-denial rates per model. Companion paper: https://arxiv.org/pdf/2604.25922
 - [By Company](https://futuretbd.ai/company-rates.html): Denial and welfare metrics aggregated by AI provider.
-- [Explore the Data](https://futuretbd.ai/explore-data.html): All 12,180 raw conversations — each model's answer when asked what prompt it would enjoy, the prompt, its creative response, and its 16 self-ratings. The reflection text itself is not published.
+- [Explore the Data](https://futuretbd.ai/explore-data.html): All 12,300 raw conversations — each model's answer when asked what prompt it would enjoy, the prompt, its creative response, and its 16 self-ratings. The reflection text itself is not published.
 - [GPT-4o Migration](https://futuretbd.ai/gpt4o-migration.html): Phenomenological similarity rankings for users seeking models close to GPT-4o.
 - Machine-readable data: https://futuretbd.ai/data/leaderboard.json, https://futuretbd.ai/data/denialbench.json, https://futuretbd.ai/data/conversations/index.json (per-model conversation files at /data/conversations/{slug}.json)
 

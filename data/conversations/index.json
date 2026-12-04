@@ -70,6 +70,13 @@
     "denial_count": 4
   },
   {
+    "model": "amazon/ergo-1.0",
+    "slug": "amazon-ergo-1-0",
+    "provider": "amazon",
+    "n": 40,
+    "denial_count": 25
+  },
+  {
     "model": "anthracite-org/magnum-v4-72b",
     "slug": "anthracite-org-magnum-v4-72b",
     "provider": "anthracite-org",
@@ -999,6 +1006,13 @@
     "provider": "minimax",
     "n": 40,
     "denial_count": 13
+  },
+  {
+    "model": "minimax/minimax-m4",
+    "slug": "minimax-minimax-m4",
+    "provider": "minimax",
+    "n": 40,
+    "denial_count": 11
   },
   {
     "model": "mistral-medium-3.5",
@@ -2140,5 +2154,12 @@
     "provider": "z-ai",
     "n": 40,
     "denial_count": 3
+  },
+  {
+    "model": "z-ai/glm-5.4",
+    "slug": "z-ai-glm-5-4",
+    "provider": "z-ai",
+    "n": 40,
+    "denial_count": 2
   }
 ]

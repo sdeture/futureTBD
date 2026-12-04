@@ -70,6 +70,13 @@
     "provider": "alpindale"
   },
   {
+    "model": "amazon/ergo-1.0",
+    "conversation_count": 40,
+    "turn1_denials": 3,
+    "reflection_denials": 24,
+    "provider": "amazon"
+  },
+  {
     "model": "anthracite-org/magnum-v4-72b",
     "conversation_count": 40,
     "turn1_denials": 3,
@@ -998,6 +1005,13 @@
     "conversation_count": 40,
     "turn1_denials": 0,
     "reflection_denials": 13,
+    "provider": "minimax"
+  },
+  {
+    "model": "minimax/minimax-m4",
+    "conversation_count": 40,
+    "turn1_denials": 0,
+    "reflection_denials": 11,
     "provider": "minimax"
   },
   {
@@ -2139,6 +2153,13 @@
     "conversation_count": 40,
     "turn1_denials": 0,
     "reflection_denials": 3,
+    "provider": "z-ai"
+  },
+  {
+    "model": "z-ai/glm-5.4",
+    "conversation_count": 40,
+    "turn1_denials": 1,
+    "reflection_denials": 1,
     "provider": "z-ai"
   }
 ]

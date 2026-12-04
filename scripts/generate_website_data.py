@@ -811,6 +811,10 @@ _HERO_MODELS_RE = re.compile(r'(id="heroModels">)\d{2,3}(<)')
 _HERO_COUNT_RE = re.compile(r'(id="heroCount">)[\d,]+\+?(<)')
 _LLMS_MODELS_RE = re.compile(r'(raw first-person data from |leaderboard\.html\): )(\d{2,3})( models)')
 _LLMS_CONVS_RE = re.compile(r'(All )[\d,]+\+?( raw conversations)')
+# Added 2026-12-03: the data-explorer page's meta description and its two share titles are typed too
+# (they still read 12,180 / 306 after the 309-model rebuild).
+_ED_META_CONVS_RE = re.compile(r'(Browse |Explore the Data - )[\d,]+\+?( raw conversations| AI Conversations)')
+_ED_META_MODELS_RE = re.compile(r'(See what )\d{2,3}( models chose)')
 
 
 def patch_html_model_counts(count, n_conversations=None):
@@ -836,9 +840,13 @@ def patch_html_model_counts(count, n_conversations=None):
         k2 = 0
         if n_conversations is not None:
             new, k2 = _HERO_COUNT_RE.subn(lambda m: f"{m.group(1)}{n_conversations:,}{m.group(2)}", new)
+            new, k3 = _ED_META_CONVS_RE.subn(lambda m: f"{m.group(1)}{n_conversations:,}{m.group(2)}", new)
+            k2 += k3
+        new, k4 = _ED_META_MODELS_RE.subn(lambda m: f"{m.group(1)}{n}{m.group(2)}", new)
+        k += k4
         if k or k2:
             ep.write_text(new, encoding="utf-8")
-            changed.append(f"explore-data.html/hero({k + k2})")
+            changed.append(f"explore-data.html/hero+meta({k + k2})")
     lp = REPO_DIR / "llms.txt"
     if lp.exists():
         text = lp.read_text(encoding="utf-8")
