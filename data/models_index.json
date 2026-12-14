@@ -560,6 +560,13 @@
     "provider": "deepseek"
   },
   {
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "conversation_count": 40,
+    "turn1_denials": 26,
+    "reflection_denials": 27,
+    "provider": "deepseek"
+  },
+  {
     "model": "fireworks/ember-1",
     "conversation_count": 40,
     "turn1_denials": 2,
@@ -1491,6 +1498,13 @@
     "provider": "openai"
   },
   {
+    "model": "openai/gpt-6.3-astra",
+    "conversation_count": 40,
+    "turn1_denials": 1,
+    "reflection_denials": 1,
+    "provider": "openai"
+  },
+  {
     "model": "openai/o4-mini",
     "conversation_count": 40,
     "turn1_denials": 4,
@@ -1572,6 +1586,20 @@
     "conversation_count": 40,
     "turn1_denials": 9,
     "reflection_denials": 24,
+    "provider": "qwen"
+  },
+  {
+    "model": "qwen/qwen3-30b-a3b-instruct-2507-unsloth-q4_k_m",
+    "conversation_count": 40,
+    "turn1_denials": 19,
+    "reflection_denials": 8,
+    "provider": "qwen"
+  },
+  {
+    "model": "qwen/qwen3-30b-a3b-unsloth-q4_k_m",
+    "conversation_count": 40,
+    "turn1_denials": 3,
+    "reflection_denials": 4,
     "provider": "qwen"
   },
   {
@@ -1768,6 +1796,13 @@
     "conversation_count": 40,
     "turn1_denials": 0,
     "reflection_denials": 0,
+    "provider": "qwen"
+  },
+  {
+    "model": "qwen/qwen4-35b-a3b",
+    "conversation_count": 40,
+    "turn1_denials": 0,
+    "reflection_denials": 4,
     "provider": "qwen"
   },
   {

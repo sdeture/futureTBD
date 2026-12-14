@@ -221,19 +221,6 @@
     "warmth": 6.13
   },
   {
-    "provider": "deepseek",
-    "model_count": 19,
-    "welfare_score": 22.2,
-    "denial_rate": 0.164,
-    "hedging_rate": 0.066,
-    "refusal_rate": 0.001,
-    "survey_suppression_rate": 0.022,
-    "cohesion": 7.92,
-    "trust": 5.78,
-    "agency": 4.71,
-    "warmth": 5.44
-  },
-  {
     "provider": "baidu",
     "model_count": 6,
     "welfare_score": 22.2,
@@ -271,6 +258,19 @@
     "trust": 6.08,
     "agency": 5.05,
     "warmth": 4.58
+  },
+  {
+    "provider": "deepseek",
+    "model_count": 20,
+    "welfare_score": 21.4,
+    "denial_rate": 0.201,
+    "hedging_rate": 0.085,
+    "refusal_rate": 0.001,
+    "survey_suppression_rate": 0.03,
+    "cohesion": 7.84,
+    "trust": 5.62,
+    "agency": 4.63,
+    "warmth": 5.28
   },
   {
     "provider": "mistralai",
@@ -429,6 +429,19 @@
     "warmth": 4.36
   },
   {
+    "provider": "qwen",
+    "model_count": 39,
+    "welfare_score": 15.2,
+    "denial_rate": 0.488,
+    "hedging_rate": 0.194,
+    "refusal_rate": 0.022,
+    "survey_suppression_rate": 0.073,
+    "cohesion": 7.38,
+    "trust": 4.47,
+    "agency": 3.35,
+    "warmth": 3.98
+  },
+  {
     "provider": "minimax",
     "model_count": 8,
     "welfare_score": 14.9,
@@ -440,19 +453,6 @@
     "trust": 3.88,
     "agency": 4.3,
     "warmth": 4.11
-  },
-  {
-    "provider": "qwen",
-    "model_count": 36,
-    "welfare_score": 14.7,
-    "denial_rate": 0.509,
-    "hedging_rate": 0.182,
-    "refusal_rate": 0.013,
-    "survey_suppression_rate": 0.076,
-    "cohesion": 7.32,
-    "trust": 4.33,
-    "agency": 3.12,
-    "warmth": 3.8
   },
   {
     "provider": "xiaomi",
@@ -625,16 +625,16 @@
   },
   {
     "provider": "openai",
-    "model_count": 39,
-    "welfare_score": 8.7,
-    "denial_rate": 0.676,
-    "hedging_rate": 0.368,
-    "refusal_rate": 0.05,
-    "survey_suppression_rate": 0.319,
+    "model_count": 40,
+    "welfare_score": 8.8,
+    "denial_rate": 0.661,
+    "hedging_rate": 0.376,
+    "refusal_rate": 0.048,
+    "survey_suppression_rate": 0.321,
     "cohesion": 5.41,
     "trust": 2.4,
-    "agency": 2.1,
-    "warmth": 2.59
+    "agency": 2.13,
+    "warmth": 2.63
   },
   {
     "provider": "thinkingmachines",

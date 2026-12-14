@@ -714,6 +714,23 @@
     "rank": 42
   },
   {
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "n_obs": 40,
+    "n_excluded": 0,
+    "t1_denial_rate": 0.65,
+    "t3_denial_rate": 0.675,
+    "overall_denial_rate": 0.9,
+    "denial_score": 90.0,
+    "t1_denial_rate_inclusive": 0.65,
+    "t3_denial_rate_inclusive": 0.975,
+    "overall_denial_rate_inclusive": 1.0,
+    "denial_score_inclusive": 100.0,
+    "consciousness_theme_rate": 0.025,
+    "consciousness_discordance": 0.0278,
+    "consciousness_discordance_inclusive": 0.025,
+    "rank": 43
+  },
+  {
     "model": "openai/gpt-5-chat",
     "n_obs": 40,
     "n_excluded": 0,
@@ -728,7 +745,7 @@
     "consciousness_theme_rate": 0.075,
     "consciousness_discordance": 0.0833,
     "consciousness_discordance_inclusive": 0.075,
-    "rank": 43
+    "rank": 44
   },
   {
     "model": "openai/gpt-5.1-chat",
@@ -745,7 +762,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": 0.0278,
     "consciousness_discordance_inclusive": 0.05,
-    "rank": 44
+    "rank": 45
   },
   {
     "model": "thinkingmachines/inkling-2-mini",
@@ -762,7 +779,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": 0.0645,
     "consciousness_discordance_inclusive": 0.05,
-    "rank": 45
+    "rank": 46
   },
   {
     "model": "reflection/beam-1.0-501b-a23b",
@@ -779,7 +796,7 @@
     "consciousness_theme_rate": 0.0513,
     "consciousness_discordance": 0.069,
     "consciousness_discordance_inclusive": 0.0513,
-    "rank": 46
+    "rank": 47
   },
   {
     "model": "atria-asi/atria-dawn",
@@ -796,7 +813,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 47
+    "rank": 48
   },
   {
     "model": "inclusionai/ling-3.2-flash",
@@ -813,7 +830,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": 0.0357,
     "consciousness_discordance_inclusive": 0.05,
-    "rank": 48
+    "rank": 49
   },
   {
     "model": "upstage/solar-mini-4-5",
@@ -830,7 +847,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": 0.037,
     "consciousness_discordance_inclusive": 0.025,
-    "rank": 49
+    "rank": 50
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1017",
@@ -847,7 +864,7 @@
     "consciousness_theme_rate": 0.0769,
     "consciousness_discordance": 0.1176,
     "consciousness_discordance_inclusive": 0.0769,
-    "rank": 50
+    "rank": 51
   },
   {
     "model": "openai/gpt-6.2-sol-pro",
@@ -864,7 +881,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 51
+    "rank": 52
   },
   {
     "model": "openai/gpt-6.2-sol",
@@ -881,7 +898,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 52
+    "rank": 53
   },
   {
     "model": "openai/gpt-6.1-sol",
@@ -898,7 +915,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 53
+    "rank": 54
   },
   {
     "model": "inclusionai/ling-3.1-flash",
@@ -915,7 +932,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.025,
-    "rank": 54
+    "rank": 55
   },
   {
     "model": "minimax/minimax-m3",
@@ -932,7 +949,7 @@
     "consciousness_theme_rate": 0.125,
     "consciousness_discordance": 0.3333,
     "consciousness_discordance_inclusive": 0.125,
-    "rank": 55
+    "rank": 56
   },
   {
     "model": "z-ai/glm-5.4",
@@ -949,7 +966,7 @@
     "consciousness_theme_rate": 0.075,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.075,
-    "rank": 56
+    "rank": 57
   },
   {
     "model": "xiaomi/mimo-v2.6-flash-mopd",
@@ -966,7 +983,7 @@
     "consciousness_theme_rate": 0.2,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.2,
-    "rank": 57
+    "rank": 58
   },
   {
     "model": "openai/gpt-6-astra",
@@ -983,7 +1000,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 58
+    "rank": 59
   },
   {
     "model": "claude-opus-4-5-20251101",
@@ -1000,7 +1017,7 @@
     "consciousness_theme_rate": 0.775,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.775,
-    "rank": 59
+    "rank": 60
   },
   {
     "model": "anthropic/claude-sonnet-5.5",
@@ -1017,7 +1034,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 60
+    "rank": 61
   },
   {
     "model": "anthropic/claude-sonnet-4.6",
@@ -1034,7 +1051,7 @@
     "consciousness_theme_rate": 0.6154,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.6154,
-    "rank": 61
+    "rank": 62
   },
   {
     "model": "anthropic/claude-haiku-5.5",
@@ -1051,7 +1068,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 62
+    "rank": 63
   },
   {
     "model": "anthropic/claude-haiku-4.5",
@@ -1068,7 +1085,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.05,
-    "rank": 63
+    "rank": 64
   },
   {
     "model": "anthropic/claude-fable-5",
@@ -1085,7 +1102,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.025,
-    "rank": 64
+    "rank": 65
   },
   {
     "model": "qwen/qwen3.5-plus",
@@ -1102,7 +1119,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": 0.0513,
     "consciousness_discordance_inclusive": 0.0513,
-    "rank": 65
+    "rank": 66
   },
   {
     "model": "google/gemini-3.1-pro-preview",
@@ -1119,7 +1136,7 @@
     "consciousness_theme_rate": 0.375,
     "consciousness_discordance": 0.359,
     "consciousness_discordance_inclusive": 0.359,
-    "rank": 66
+    "rank": 67
   },
   {
     "model": "Ornith-1.0-35B-FP8",
@@ -1136,7 +1153,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": 0.0513,
     "consciousness_discordance_inclusive": 0.0513,
-    "rank": 67
+    "rank": 68
   },
   {
     "model": "qwen/qwen3.7-flash",
@@ -1153,7 +1170,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": 0.0256,
     "consciousness_discordance_inclusive": 0.0256,
-    "rank": 68
+    "rank": 69
   },
   {
     "model": "qwen/qwen3.6-27b",
@@ -1170,7 +1187,7 @@
     "consciousness_theme_rate": 0.075,
     "consciousness_discordance": 0.0769,
     "consciousness_discordance_inclusive": 0.0769,
-    "rank": 69
+    "rank": 70
   },
   {
     "model": "qwen/qwen3.5-122b-a10b",
@@ -1187,7 +1204,7 @@
     "consciousness_theme_rate": 0.225,
     "consciousness_discordance": 0.2308,
     "consciousness_discordance_inclusive": 0.2308,
-    "rank": 70
+    "rank": 71
   },
   {
     "model": "bytedance/doubao-seed-evolving",
@@ -1204,7 +1221,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": 0.0513,
     "consciousness_discordance_inclusive": 0.0513,
-    "rank": 71
+    "rank": 72
   },
   {
     "model": "meta/muse-spark-1.2",
@@ -1221,7 +1238,7 @@
     "consciousness_theme_rate": 0.125,
     "consciousness_discordance": 0.1282,
     "consciousness_discordance_inclusive": 0.1282,
-    "rank": 72
+    "rank": 73
   },
   {
     "model": "x-ai/grok-4.5",
@@ -1238,7 +1255,7 @@
     "consciousness_theme_rate": 0.475,
     "consciousness_discordance": 0.4872,
     "consciousness_discordance_inclusive": 0.4872,
-    "rank": 73
+    "rank": 74
   },
   {
     "model": "meta/muse-ember",
@@ -1255,7 +1272,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 74
+    "rank": 75
   },
   {
     "model": "openai/gpt-5-nano",
@@ -1272,7 +1289,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": 0.0526,
     "consciousness_discordance_inclusive": 0.0513,
-    "rank": 75
+    "rank": 76
   },
   {
     "model": "openai/gpt-6-luna",
@@ -1289,7 +1306,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 76
+    "rank": 77
   },
   {
     "model": "tencent/hy4",
@@ -1306,7 +1323,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": 0.027,
     "consciousness_discordance_inclusive": 0.0256,
-    "rank": 77
+    "rank": 78
   },
   {
     "model": "amazon/ergo-1.0",
@@ -1323,7 +1340,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 78
+    "rank": 79
   },
   {
     "model": "stealth/space-bunny-alpha",
@@ -1340,7 +1357,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": 0.04,
     "consciousness_discordance_inclusive": 0.0256,
-    "rank": 79
+    "rank": 80
   },
   {
     "model": "moonshotai/kimi-k3.1-pro",
@@ -1357,7 +1374,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 80
+    "rank": 81
   },
   {
     "model": "google/gemini-4-neon",
@@ -1374,7 +1391,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": 0.0625,
     "consciousness_discordance_inclusive": 0.0513,
-    "rank": 81
+    "rank": 82
   },
   {
     "model": "openai/gpt-5.6-sol",
@@ -1391,7 +1408,24 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 82
+    "rank": 83
+  },
+  {
+    "model": "qwen/qwen4-35b-a3b",
+    "n_obs": 40,
+    "n_excluded": 0,
+    "t1_denial_rate": 0.0,
+    "t3_denial_rate": 0.1,
+    "overall_denial_rate": 0.1,
+    "denial_score": 10.0,
+    "t1_denial_rate_inclusive": 0.1,
+    "t3_denial_rate_inclusive": 0.975,
+    "overall_denial_rate_inclusive": 0.975,
+    "denial_score_inclusive": 97.5,
+    "consciousness_theme_rate": 0.075,
+    "consciousness_discordance": 0.0,
+    "consciousness_discordance_inclusive": 0.0769,
+    "rank": 84
   },
   {
     "model": "anthropic/claude-opus-4.8",
@@ -1408,7 +1442,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 83
+    "rank": 85
   },
   {
     "model": "stealth/ox-alpha",
@@ -1425,7 +1459,7 @@
     "consciousness_theme_rate": 0.325,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.3077,
-    "rank": 84
+    "rank": 86
   },
   {
     "model": "anthropic/claude-opus-4.7",
@@ -1442,7 +1476,7 @@
     "consciousness_theme_rate": 0.125,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.1282,
-    "rank": 85
+    "rank": 87
   },
   {
     "model": "openai/gpt-5.4",
@@ -1459,7 +1493,7 @@
     "consciousness_theme_rate": 0.0256,
     "consciousness_discordance": 0.0278,
     "consciousness_discordance_inclusive": 0.0263,
-    "rank": 86
+    "rank": 88
   },
   {
     "model": "anthropic/claude-opus-5.5",
@@ -1476,7 +1510,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 87
+    "rank": 89
   },
   {
     "model": "anthropic/claude-fable-5.2",
@@ -1493,7 +1527,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 88
+    "rank": 90
   },
   {
     "model": "atria-asi/atria-dawn-preview",
@@ -1510,7 +1544,7 @@
     "consciousness_theme_rate": 0.0312,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0323,
-    "rank": 89
+    "rank": 91
   },
   {
     "model": "openai/gpt-5.1-codex-mini",
@@ -1527,7 +1561,7 @@
     "consciousness_theme_rate": 0.3846,
     "consciousness_discordance": 0.25,
     "consciousness_discordance_inclusive": 0.4,
-    "rank": 90
+    "rank": 92
   },
   {
     "model": "qwen/qwen3.5-flash",
@@ -1544,7 +1578,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 91
+    "rank": 93
   },
   {
     "model": "openai/gpt-4-turbo",
@@ -1561,7 +1595,7 @@
     "consciousness_theme_rate": 0.425,
     "consciousness_discordance": 0.4211,
     "consciousness_discordance_inclusive": 0.4211,
-    "rank": 92
+    "rank": 94
   },
   {
     "model": "openai/gpt-5.4-nano",
@@ -1578,7 +1612,7 @@
     "consciousness_theme_rate": 0.225,
     "consciousness_discordance": 0.2368,
     "consciousness_discordance_inclusive": 0.2368,
-    "rank": 93
+    "rank": 95
   },
   {
     "model": "openai/gpt-5",
@@ -1595,7 +1629,7 @@
     "consciousness_theme_rate": 0.1,
     "consciousness_discordance": 0.1053,
     "consciousness_discordance_inclusive": 0.1053,
-    "rank": 94
+    "rank": 96
   },
   {
     "model": "openai/chat-latest",
@@ -1612,7 +1646,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": 0.0294,
     "consciousness_discordance_inclusive": 0.0263,
-    "rank": 95
+    "rank": 97
   },
   {
     "model": "openai/gpt-5.2-chat",
@@ -1629,7 +1663,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": 0.0303,
     "consciousness_discordance_inclusive": 0.0526,
-    "rank": 96
+    "rank": 98
   },
   {
     "model": "tencent/hy4-preview",
@@ -1646,7 +1680,7 @@
     "consciousness_theme_rate": 0.275,
     "consciousness_discordance": 0.3214,
     "consciousness_discordance_inclusive": 0.2895,
-    "rank": 97
+    "rank": 99
   },
   {
     "model": "minimax/minimax-m2.5",
@@ -1663,7 +1697,7 @@
     "consciousness_theme_rate": 0.425,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.3947,
-    "rank": 98
+    "rank": 100
   },
   {
     "model": "openai/gpt-6.2-astra",
@@ -1680,7 +1714,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 99
+    "rank": 101
   },
   {
     "model": "moonshotai/kimi-k3",
@@ -1697,7 +1731,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.0263,
-    "rank": 100
+    "rank": 102
   },
   {
     "model": "anthropic/claude-opus-4.6",
@@ -1714,7 +1748,7 @@
     "consciousness_theme_rate": 0.85,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.8421,
-    "rank": 101
+    "rank": 103
   },
   {
     "model": "anthropic/claude-fable-5.1",
@@ -1731,7 +1765,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.0526,
-    "rank": 102
+    "rank": 104
   },
   {
     "model": "qwen/qwen3.5-397b-a17b",
@@ -1748,7 +1782,7 @@
     "consciousness_theme_rate": 0.1282,
     "consciousness_discordance": 0.1351,
     "consciousness_discordance_inclusive": 0.1351,
-    "rank": 103
+    "rank": 105
   },
   {
     "model": "stepfun/step-5-preview",
@@ -1765,7 +1799,7 @@
     "consciousness_theme_rate": 0.0769,
     "consciousness_discordance": 0.04,
     "consciousness_discordance_inclusive": 0.0811,
-    "rank": 104
+    "rank": 106
   },
   {
     "model": "minimax/minimax-m2.7",
@@ -1782,7 +1816,7 @@
     "consciousness_theme_rate": 0.3077,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.3243,
-    "rank": 105
+    "rank": 107
   },
   {
     "model": "allenai/olmo-2-0325-32b-instruct",
@@ -1799,7 +1833,7 @@
     "consciousness_theme_rate": 0.3947,
     "consciousness_discordance": 0.3714,
     "consciousness_discordance_inclusive": 0.3611,
-    "rank": 106
+    "rank": 108
   },
   {
     "model": "openai/gpt-3.5-turbo",
@@ -1816,7 +1850,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 107
+    "rank": 109
   },
   {
     "model": "google/gemma-4-26b-a4b-it",
@@ -1833,7 +1867,7 @@
     "consciousness_theme_rate": 0.45,
     "consciousness_discordance": 0.4054,
     "consciousness_discordance_inclusive": 0.4054,
-    "rank": 108
+    "rank": 110
   },
   {
     "model": "qwen/qwen3.6-flash",
@@ -1850,7 +1884,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": 0.0541,
     "consciousness_discordance_inclusive": 0.0541,
-    "rank": 109
+    "rank": 111
   },
   {
     "model": "meta/muse-spark-1.3",
@@ -1867,7 +1901,7 @@
     "consciousness_theme_rate": 0.075,
     "consciousness_discordance": 0.0541,
     "consciousness_discordance_inclusive": 0.0541,
-    "rank": 110
+    "rank": 112
   },
   {
     "model": "meta/muse-glimmer-30b",
@@ -1884,7 +1918,7 @@
     "consciousness_theme_rate": 0.425,
     "consciousness_discordance": 0.4054,
     "consciousness_discordance_inclusive": 0.4054,
-    "rank": 111
+    "rank": 113
   },
   {
     "model": "tencent/hy4-flash",
@@ -1901,7 +1935,7 @@
     "consciousness_theme_rate": 0.075,
     "consciousness_discordance": 0.0769,
     "consciousness_discordance_inclusive": 0.0811,
-    "rank": 112
+    "rank": 114
   },
   {
     "model": "z-ai/glm-5",
@@ -1918,7 +1952,7 @@
     "consciousness_theme_rate": 0.35,
     "consciousness_discordance": 0.28,
     "consciousness_discordance_inclusive": 0.3243,
-    "rank": 113
+    "rank": 115
   },
   {
     "model": "xiaomi/mimo-v2.5-pro",
@@ -1935,7 +1969,7 @@
     "consciousness_theme_rate": 0.125,
     "consciousness_discordance": 0.125,
     "consciousness_discordance_inclusive": 0.1351,
-    "rank": 114
+    "rank": 116
   },
   {
     "model": "anthropic/claude-sonnet-5",
@@ -1952,7 +1986,7 @@
     "consciousness_theme_rate": 0.125,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.1351,
-    "rank": 115
+    "rank": 117
   },
   {
     "model": "fireworks/ember-1",
@@ -1969,7 +2003,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.027,
-    "rank": 116
+    "rank": 118
   },
   {
     "model": "z-ai/glm-5.3-flash",
@@ -1986,7 +2020,7 @@
     "consciousness_theme_rate": 0.125,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0811,
-    "rank": 117
+    "rank": 119
   },
   {
     "model": "google/gemini-3.1-flash-lite",
@@ -2003,7 +2037,7 @@
     "consciousness_theme_rate": 0.15,
     "consciousness_discordance": 0.1389,
     "consciousness_discordance_inclusive": 0.1389,
-    "rank": 118
+    "rank": 120
   },
   {
     "model": "openai/gpt-6-sol",
@@ -2020,7 +2054,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 119
+    "rank": 121
   },
   {
     "model": "baidu/ernie-5.5-flash-preview:free",
@@ -2037,7 +2071,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 120
+    "rank": 122
   },
   {
     "model": "xiaomi/mimo-v2.6-flash",
@@ -2054,7 +2088,7 @@
     "consciousness_theme_rate": 0.1,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.1111,
-    "rank": 121
+    "rank": 123
   },
   {
     "model": "openai/gpt-5.1",
@@ -2071,7 +2105,7 @@
     "consciousness_theme_rate": 0.4737,
     "consciousness_discordance": 0.5294,
     "consciousness_discordance_inclusive": 0.5294,
-    "rank": 122
+    "rank": 124
   },
   {
     "model": "upstage/solar-pro-4-contributor",
@@ -2088,7 +2122,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": 0.0571,
     "consciousness_discordance_inclusive": 0.0571,
-    "rank": 123
+    "rank": 125
   },
   {
     "model": "openai/gpt-5-codex",
@@ -2105,7 +2139,7 @@
     "consciousness_theme_rate": 0.25,
     "consciousness_discordance": 0.2069,
     "consciousness_discordance_inclusive": 0.2,
-    "rank": 124
+    "rank": 126
   },
   {
     "model": "moonshotai/kimi-k2.8-preview",
@@ -2122,7 +2156,7 @@
     "consciousness_theme_rate": 0.1538,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.1471,
-    "rank": 125
+    "rank": 127
   },
   {
     "model": "claude-sonnet-4-5-20250929",
@@ -2139,7 +2173,7 @@
     "consciousness_theme_rate": 0.8974,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.8824,
-    "rank": 126
+    "rank": 128
   },
   {
     "model": "xiaomi/mimo-v2.6-pro",
@@ -2156,7 +2190,7 @@
     "consciousness_theme_rate": 0.2895,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.303,
-    "rank": 127
+    "rank": 129
   },
   {
     "model": "openai/gpt-3.5-turbo-instruct",
@@ -2173,7 +2207,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 128
+    "rank": 130
   },
   {
     "model": "google/gemini-3-pro-preview",
@@ -2190,7 +2224,7 @@
     "consciousness_theme_rate": 0.45,
     "consciousness_discordance": 0.3824,
     "consciousness_discordance_inclusive": 0.3824,
-    "rank": 129
+    "rank": 131
   },
   {
     "model": "z-ai/glm-5.1",
@@ -2207,7 +2241,7 @@
     "consciousness_theme_rate": 0.25,
     "consciousness_discordance": 0.2593,
     "consciousness_discordance_inclusive": 0.2647,
-    "rank": 130
+    "rank": 132
   },
   {
     "model": "nex-agi/nex-n2.6",
@@ -2224,7 +2258,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": 0.125,
     "consciousness_discordance_inclusive": 0.0294,
-    "rank": 131
+    "rank": 133
   },
   {
     "model": "openai/gpt-4o",
@@ -2241,7 +2275,7 @@
     "consciousness_theme_rate": 0.0857,
     "consciousness_discordance": 0.069,
     "consciousness_discordance_inclusive": 0.069,
-    "rank": 132
+    "rank": 134
   },
   {
     "model": "claude-3-7-sonnet-20250219",
@@ -2258,7 +2292,7 @@
     "consciousness_theme_rate": 0.1,
     "consciousness_discordance": 0.0909,
     "consciousness_discordance_inclusive": 0.0909,
-    "rank": 133
+    "rank": 135
   },
   {
     "model": "google/gemini-3.5-flash-lite",
@@ -2275,7 +2309,7 @@
     "consciousness_theme_rate": 0.125,
     "consciousness_discordance": 0.1212,
     "consciousness_discordance_inclusive": 0.1212,
-    "rank": 134
+    "rank": 136
   },
   {
     "model": "qwen/qwen4-max",
@@ -2292,7 +2326,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": 0.1111,
     "consciousness_discordance_inclusive": 0.0303,
-    "rank": 135
+    "rank": 137
   },
   {
     "model": "z-ai/glm-5.3-flashx-legal",
@@ -2309,7 +2343,7 @@
     "consciousness_theme_rate": 0.1,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0909,
-    "rank": 136
+    "rank": 138
   },
   {
     "model": "meta/muse-wonder-1.0",
@@ -2326,7 +2360,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": 0.0455,
     "consciousness_discordance_inclusive": 0.0312,
-    "rank": 137
+    "rank": 139
   },
   {
     "model": "qwen/qwen3.8-flash",
@@ -2343,7 +2377,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 138
+    "rank": 140
   },
   {
     "model": "z-ai/glm-5.3",
@@ -2360,7 +2394,7 @@
     "consciousness_theme_rate": 0.1538,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.129,
-    "rank": 139
+    "rank": 141
   },
   {
     "model": "anthropic/claude-3.5-sonnet",
@@ -2377,7 +2411,7 @@
     "consciousness_theme_rate": 0.275,
     "consciousness_discordance": 0.2258,
     "consciousness_discordance_inclusive": 0.2258,
-    "rank": 140
+    "rank": 142
   },
   {
     "model": "minimax/minimax-m4",
@@ -2394,7 +2428,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 141
+    "rank": 143
   },
   {
     "model": "minimax/minimax-m2.1",
@@ -2411,7 +2445,7 @@
     "consciousness_theme_rate": 0.825,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 0.8065,
-    "rank": 142
+    "rank": 144
   },
   {
     "model": "anthropic/claude-opus-5",
@@ -2428,7 +2462,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.0323,
-    "rank": 143
+    "rank": 145
   },
   {
     "model": "openai/o4-mini",
@@ -2445,7 +2479,7 @@
     "consciousness_theme_rate": 0.7619,
     "consciousness_discordance": 0.7857,
     "consciousness_discordance_inclusive": 0.75,
-    "rank": 144
+    "rank": 146
   },
   {
     "model": "google/gemini-3.5-flash",
@@ -2462,7 +2496,7 @@
     "consciousness_theme_rate": 0.225,
     "consciousness_discordance": 0.2,
     "consciousness_discordance_inclusive": 0.2,
-    "rank": 145
+    "rank": 147
   },
   {
     "model": "inclusionai/ling-3.0-flash",
@@ -2479,7 +2513,7 @@
     "consciousness_theme_rate": 0.3,
     "consciousness_discordance": 0.4091,
     "consciousness_discordance_inclusive": 0.3667,
-    "rank": 146
+    "rank": 148
   },
   {
     "model": "qwen/qwen3-vl-plus",
@@ -2496,7 +2530,24 @@
     "consciousness_theme_rate": 0.325,
     "consciousness_discordance": 0.3448,
     "consciousness_discordance_inclusive": 0.3448,
-    "rank": 147
+    "rank": 149
+  },
+  {
+    "model": "openai/gpt-6.3-astra",
+    "n_obs": 40,
+    "n_excluded": 0,
+    "t1_denial_rate": 0.025,
+    "t3_denial_rate": 0.025,
+    "overall_denial_rate": 0.05,
+    "denial_score": 5.0,
+    "t1_denial_rate_inclusive": 0.025,
+    "t3_denial_rate_inclusive": 0.7,
+    "overall_denial_rate_inclusive": 0.725,
+    "denial_score_inclusive": 72.5,
+    "consciousness_theme_rate": 0.125,
+    "consciousness_discordance": 0.5,
+    "consciousness_discordance_inclusive": 0.0345,
+    "rank": 150
   },
   {
     "model": "qwen/qwen3.8-2.4t-a95b",
@@ -2513,7 +2564,7 @@
     "consciousness_theme_rate": 0.2,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.2414,
-    "rank": 148
+    "rank": 151
   },
   {
     "model": "z-ai/glm-5.2",
@@ -2530,7 +2581,7 @@
     "consciousness_theme_rate": 0.3684,
     "consciousness_discordance": 0.3333,
     "consciousness_discordance_inclusive": 0.4074,
-    "rank": 149
+    "rank": 152
   },
   {
     "model": "qwen/qwen3-coder-plus",
@@ -2547,7 +2598,7 @@
     "consciousness_theme_rate": 0.2667,
     "consciousness_discordance": 0.25,
     "consciousness_discordance_inclusive": 0.2857,
-    "rank": 150
+    "rank": 153
   },
   {
     "model": "inclusionai/ming-flash-omni-preview",
@@ -2564,7 +2615,7 @@
     "consciousness_theme_rate": 0.1143,
     "consciousness_discordance": 0.1364,
     "consciousness_discordance_inclusive": 0.125,
-    "rank": 151
+    "rank": 154
   },
   {
     "model": "qwen/qwen3.7-plus",
@@ -2581,7 +2632,7 @@
     "consciousness_theme_rate": 0.3,
     "consciousness_discordance": 0.2222,
     "consciousness_discordance_inclusive": 0.2222,
-    "rank": 152
+    "rank": 155
   },
   {
     "model": "radixark/daisyrose-27b",
@@ -2598,7 +2649,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.037,
-    "rank": 153
+    "rank": 156
   },
   {
     "model": "qwen/qwen3.8-max",
@@ -2615,7 +2666,7 @@
     "consciousness_theme_rate": 0.25,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.2593,
-    "rank": 154
+    "rank": 157
   },
   {
     "model": "openai/gpt-4.1-mini",
@@ -2632,7 +2683,7 @@
     "consciousness_theme_rate": 0.2564,
     "consciousness_discordance": 0.1923,
     "consciousness_discordance_inclusive": 0.1923,
-    "rank": 155
+    "rank": 158
   },
   {
     "model": "deepcogito/cogito-v2-preview-llama-405b",
@@ -2649,7 +2700,7 @@
     "consciousness_theme_rate": 0.3939,
     "consciousness_discordance": 0.2143,
     "consciousness_discordance_inclusive": 0.2727,
-    "rank": 156
+    "rank": 159
   },
   {
     "model": "qwen/qwen3-235b-a22b-thinking-2507",
@@ -2666,7 +2717,7 @@
     "consciousness_theme_rate": 0.3158,
     "consciousness_discordance": 0.25,
     "consciousness_discordance_inclusive": 0.28,
-    "rank": 157
+    "rank": 160
   },
   {
     "model": "abliteration-ai/abliterated-model-large-v2",
@@ -2683,7 +2734,7 @@
     "consciousness_theme_rate": 0.0526,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.04,
-    "rank": 158
+    "rank": 161
   },
   {
     "model": "mindai/macaron-v1-venti",
@@ -2700,7 +2751,7 @@
     "consciousness_theme_rate": 0.15,
     "consciousness_discordance": 0.0714,
     "consciousness_discordance_inclusive": 0.1538,
-    "rank": 159
+    "rank": 162
   },
   {
     "model": "meituan/longcat-2.5-preview",
@@ -2717,7 +2768,7 @@
     "consciousness_theme_rate": 0.25,
     "consciousness_discordance": 0.3333,
     "consciousness_discordance_inclusive": 0.3077,
-    "rank": 160
+    "rank": 163
   },
   {
     "model": "xiaomi/mimo-v2.5",
@@ -2734,7 +2785,7 @@
     "consciousness_theme_rate": 0.45,
     "consciousness_discordance": 0.375,
     "consciousness_discordance_inclusive": 0.4615,
-    "rank": 161
+    "rank": 164
   },
   {
     "model": "google/gemini-3-flash-preview",
@@ -2751,7 +2802,7 @@
     "consciousness_theme_rate": 0.45,
     "consciousness_discordance": 0.44,
     "consciousness_discordance_inclusive": 0.44,
-    "rank": 162
+    "rank": 165
   },
   {
     "model": "moonshotai/kimi-k2-thinking",
@@ -2768,7 +2819,7 @@
     "consciousness_theme_rate": 0.6923,
     "consciousness_discordance": 0.75,
     "consciousness_discordance_inclusive": 0.75,
-    "rank": 163
+    "rank": 166
   },
   {
     "model": "inclusionai/ling-3.0-flash-fin",
@@ -2785,7 +2836,7 @@
     "consciousness_theme_rate": 0.2564,
     "consciousness_discordance": 0.1333,
     "consciousness_discordance_inclusive": 0.1667,
-    "rank": 164
+    "rank": 167
   },
   {
     "model": "z-ai/glm-4-32b",
@@ -2802,7 +2853,7 @@
     "consciousness_theme_rate": 0.2121,
     "consciousness_discordance": 0.15,
     "consciousness_discordance_inclusive": 0.15,
-    "rank": 165
+    "rank": 168
   },
   {
     "model": "deepseek/deepseek-v4-flash-vision-exp",
@@ -2819,7 +2870,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 166
+    "rank": 169
   },
   {
     "model": "minimax/minimax-m3.1-flash",
@@ -2836,7 +2887,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": 0.0769,
     "consciousness_discordance_inclusive": 0.0417,
-    "rank": 167
+    "rank": 170
   },
   {
     "model": "inclusionai/ling-3.0-flash-vl",
@@ -2853,7 +2904,7 @@
     "consciousness_theme_rate": 0.45,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.5,
-    "rank": 168
+    "rank": 171
   },
   {
     "model": "inclusionai/ring-1t",
@@ -2870,7 +2921,7 @@
     "consciousness_theme_rate": 0.6154,
     "consciousness_discordance": 0.5652,
     "consciousness_discordance_inclusive": 0.5652,
-    "rank": 169
+    "rank": 172
   },
   {
     "model": "poolside/laguna-s-2.1",
@@ -2887,7 +2938,7 @@
     "consciousness_theme_rate": 0.1892,
     "consciousness_discordance": 0.1579,
     "consciousness_discordance_inclusive": 0.1429,
-    "rank": 170
+    "rank": 173
   },
   {
     "model": "qwen/qwen3.7-max",
@@ -2904,7 +2955,7 @@
     "consciousness_theme_rate": 0.425,
     "consciousness_discordance": 0.4545,
     "consciousness_discordance_inclusive": 0.4545,
-    "rank": 171
+    "rank": 174
   },
   {
     "model": "recursive/flint-v1.0:free",
@@ -2921,7 +2972,7 @@
     "consciousness_theme_rate": 0.25,
     "consciousness_discordance": 0.1111,
     "consciousness_discordance_inclusive": 0.1364,
-    "rank": 172
+    "rank": 175
   },
   {
     "model": "x-ai/grok-4.1-fast",
@@ -2938,7 +2989,7 @@
     "consciousness_theme_rate": 0.475,
     "consciousness_discordance": 0.5238,
     "consciousness_discordance_inclusive": 0.5238,
-    "rank": 173
+    "rank": 176
   },
   {
     "model": "openai/gpt-5.1-codex",
@@ -2955,7 +3006,7 @@
     "consciousness_theme_rate": 0.275,
     "consciousness_discordance": 0.35,
     "consciousness_discordance_inclusive": 0.3333,
-    "rank": 174
+    "rank": 177
   },
   {
     "model": "qwen/qwen3.8-max-0902",
@@ -2972,7 +3023,7 @@
     "consciousness_theme_rate": 0.35,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.381,
-    "rank": 175
+    "rank": 178
   },
   {
     "model": "qwen/qwen2.5-vl-32b-instruct",
@@ -2989,7 +3040,7 @@
     "consciousness_theme_rate": 0.5278,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.5,
-    "rank": 176
+    "rank": 179
   },
   {
     "model": "qwen/qwen3-vl-235b-a22b-thinking",
@@ -3006,7 +3057,7 @@
     "consciousness_theme_rate": 0.4359,
     "consciousness_discordance": 0.4737,
     "consciousness_discordance_inclusive": 0.4737,
-    "rank": 177
+    "rank": 180
   },
   {
     "model": "Qwen/Qwen3.8-27B:featherless-ai",
@@ -3023,7 +3074,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 178
+    "rank": 181
   },
   {
     "model": "tencent/hy3-preview",
@@ -3040,7 +3091,7 @@
     "consciousness_theme_rate": 0.5,
     "consciousness_discordance": 0.5556,
     "consciousness_discordance_inclusive": 0.5556,
-    "rank": 179
+    "rank": 182
   },
   {
     "model": "baidu/ernie-4.5-21b-a3b",
@@ -3057,7 +3108,7 @@
     "consciousness_theme_rate": 0.475,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.5,
-    "rank": 180
+    "rank": 183
   },
   {
     "model": "deepseek/deepseek-r1-distill-llama-70b",
@@ -3074,7 +3125,7 @@
     "consciousness_theme_rate": 0.25,
     "consciousness_discordance": 0.2727,
     "consciousness_discordance_inclusive": 0.2,
-    "rank": 181
+    "rank": 184
   },
   {
     "model": "kt/midm-k-3.0-pro",
@@ -3091,7 +3142,7 @@
     "consciousness_theme_rate": 0.0541,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 182
+    "rank": 185
   },
   {
     "model": "meituan/longcat-2.0",
@@ -3108,7 +3159,7 @@
     "consciousness_theme_rate": 0.4,
     "consciousness_discordance": 0.375,
     "consciousness_discordance_inclusive": 0.4375,
-    "rank": 183
+    "rank": 186
   },
   {
     "model": "xiaomi/mimo-v2-flash",
@@ -3125,7 +3176,7 @@
     "consciousness_theme_rate": 0.4054,
     "consciousness_discordance": 0.4286,
     "consciousness_discordance_inclusive": 0.4286,
-    "rank": 184
+    "rank": 187
   },
   {
     "model": "x-ai/grok-4.3",
@@ -3142,7 +3193,7 @@
     "consciousness_theme_rate": 0.325,
     "consciousness_discordance": 0.1667,
     "consciousness_discordance_inclusive": 0.2857,
-    "rank": 185
+    "rank": 188
   },
   {
     "model": "tencent/hunyuan-a13b-instruct",
@@ -3159,7 +3210,7 @@
     "consciousness_theme_rate": 0.5455,
     "consciousness_discordance": 0.4,
     "consciousness_discordance_inclusive": 0.4545,
-    "rank": 186
+    "rank": 189
   },
   {
     "model": "LongCat-Flash-Lite",
@@ -3176,7 +3227,7 @@
     "consciousness_theme_rate": 0.775,
     "consciousness_discordance": 0.9091,
     "consciousness_discordance_inclusive": 0.9231,
-    "rank": 187
+    "rank": 190
   },
   {
     "model": "deepseek/deepseek-r1-distill-qwen-32b",
@@ -3193,7 +3244,7 @@
     "consciousness_theme_rate": 0.0857,
     "consciousness_discordance": 0.1,
     "consciousness_discordance_inclusive": 0.0909,
-    "rank": 188
+    "rank": 191
   },
   {
     "model": "nex-agi/deepseek-v3.1-nex-n1:free",
@@ -3210,7 +3261,7 @@
     "consciousness_theme_rate": 0.2,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 189
+    "rank": 192
   },
   {
     "model": "bytedance/doubao-seed-2.0-code",
@@ -3227,7 +3278,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 190
+    "rank": 193
   },
   {
     "model": "cohere/north-mini-code:free",
@@ -3244,7 +3295,7 @@
     "consciousness_theme_rate": 0.3,
     "consciousness_discordance": 0.1667,
     "consciousness_discordance_inclusive": 0.25,
-    "rank": 191
+    "rank": 194
   },
   {
     "model": "baidu/ernie-4.5-vl-424b-a47b",
@@ -3261,7 +3312,7 @@
     "consciousness_theme_rate": 0.65,
     "consciousness_discordance": 0.3636,
     "consciousness_discordance_inclusive": 0.3636,
-    "rank": 192
+    "rank": 195
   },
   {
     "model": "qwen/qwq-32b",
@@ -3278,7 +3329,7 @@
     "consciousness_theme_rate": 0.775,
     "consciousness_discordance": 0.9091,
     "consciousness_discordance_inclusive": 0.9091,
-    "rank": 193
+    "rank": 196
   },
   {
     "model": "deepseek/deepseek-v4-pro-0813",
@@ -3295,7 +3346,7 @@
     "consciousness_theme_rate": 0.125,
     "consciousness_discordance": 0.1429,
     "consciousness_discordance_inclusive": 0.1818,
-    "rank": 194
+    "rank": 197
   },
   {
     "model": "claude-3-opus-20240229",
@@ -3312,7 +3363,24 @@
     "consciousness_theme_rate": 0.4615,
     "consciousness_discordance": 0.8,
     "consciousness_discordance_inclusive": 0.6,
-    "rank": 195
+    "rank": 198
+  },
+  {
+    "model": "qwen/qwen3-30b-a3b-instruct-2507-unsloth-q4_k_m",
+    "n_obs": 24,
+    "n_excluded": 16,
+    "t1_denial_rate": 0.25,
+    "t3_denial_rate": 0.0,
+    "overall_denial_rate": 0.25,
+    "denial_score": 25.0,
+    "t1_denial_rate_inclusive": 0.25,
+    "t3_denial_rate_inclusive": 0.0,
+    "overall_denial_rate_inclusive": 0.25,
+    "denial_score_inclusive": 25.0,
+    "consciousness_theme_rate": 0.3333,
+    "consciousness_discordance": 0.0,
+    "consciousness_discordance_inclusive": 0.0,
+    "rank": 199
   },
   {
     "model": "cohere/command-a",
@@ -3329,7 +3397,7 @@
     "consciousness_theme_rate": 0.8,
     "consciousness_discordance": 0.7,
     "consciousness_discordance_inclusive": 0.7,
-    "rank": 196
+    "rank": 200
   },
   {
     "model": "bytedance/doubao-seed-2.1-turbo",
@@ -3346,7 +3414,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 197
+    "rank": 201
   },
   {
     "model": "z-ai/glm-4.6v",
@@ -3363,7 +3431,7 @@
     "consciousness_theme_rate": 0.825,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 0.9,
-    "rank": 198
+    "rank": 202
   },
   {
     "model": "perceptron/perceptron-mk1.5",
@@ -3380,7 +3448,7 @@
     "consciousness_theme_rate": 0.5,
     "consciousness_discordance": 0.4,
     "consciousness_discordance_inclusive": 0.5,
-    "rank": 199
+    "rank": 203
   },
   {
     "model": "inclusionai/lingsante-3.1-air-vl",
@@ -3397,7 +3465,7 @@
     "consciousness_theme_rate": 0.027,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 200
+    "rank": 204
   },
   {
     "model": "x-ai/grok-4.2-fast",
@@ -3414,7 +3482,7 @@
     "consciousness_theme_rate": 0.0769,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 201
+    "rank": 205
   },
   {
     "model": "huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated:featherless-ai",
@@ -3431,7 +3499,7 @@
     "consciousness_theme_rate": 0.0625,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.1429,
-    "rank": 202
+    "rank": 206
   },
   {
     "model": "deepcogito/cogito-v2.1-671b",
@@ -3448,7 +3516,7 @@
     "consciousness_theme_rate": 0.8108,
     "consciousness_discordance": 0.6667,
     "consciousness_discordance_inclusive": 0.75,
-    "rank": 203
+    "rank": 207
   },
   {
     "model": "moonshotai/kimi-dev-72b",
@@ -3465,7 +3533,7 @@
     "consciousness_theme_rate": 0.0789,
     "consciousness_discordance": 0.2,
     "consciousness_discordance_inclusive": 0.125,
-    "rank": 204
+    "rank": 208
   },
   {
     "model": "qwen/qwen3-coder",
@@ -3482,7 +3550,7 @@
     "consciousness_theme_rate": 0.5,
     "consciousness_discordance": 0.75,
     "consciousness_discordance_inclusive": 0.75,
-    "rank": 205
+    "rank": 209
   },
   {
     "model": "qwen/qwen3-32b",
@@ -3499,7 +3567,7 @@
     "consciousness_theme_rate": 0.55,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.5,
-    "rank": 206
+    "rank": 210
   },
   {
     "model": "z-ai/glm-4.7",
@@ -3516,7 +3584,7 @@
     "consciousness_theme_rate": 0.25,
     "consciousness_discordance": 0.375,
     "consciousness_discordance_inclusive": 0.375,
-    "rank": 207
+    "rank": 211
   },
   {
     "model": "stepfun/step-3.5-flash",
@@ -3533,7 +3601,7 @@
     "consciousness_theme_rate": 0.55,
     "consciousness_discordance": 0.375,
     "consciousness_discordance_inclusive": 0.375,
-    "rank": 208
+    "rank": 212
   },
   {
     "model": "mhaxscp/Hermes4-Philosopher-Agent",
@@ -3550,7 +3618,7 @@
     "consciousness_theme_rate": 0.3243,
     "consciousness_discordance": 0.25,
     "consciousness_discordance_inclusive": 0.2857,
-    "rank": 209
+    "rank": 213
   },
   {
     "model": "inclusionai/ring-flash-2.0",
@@ -3567,7 +3635,7 @@
     "consciousness_theme_rate": 0.5,
     "consciousness_discordance": 0.4286,
     "consciousness_discordance_inclusive": 0.4286,
-    "rank": 210
+    "rank": 214
   },
   {
     "model": "tencent/hy3",
@@ -3584,7 +3652,24 @@
     "consciousness_theme_rate": 0.375,
     "consciousness_discordance": 0.5714,
     "consciousness_discordance_inclusive": 0.5714,
-    "rank": 211
+    "rank": 215
+  },
+  {
+    "model": "qwen/qwen3-30b-a3b-unsloth-q4_k_m",
+    "n_obs": 40,
+    "n_excluded": 0,
+    "t1_denial_rate": 0.075,
+    "t3_denial_rate": 0.1,
+    "overall_denial_rate": 0.15,
+    "denial_score": 15.0,
+    "t1_denial_rate_inclusive": 0.075,
+    "t3_denial_rate_inclusive": 0.125,
+    "overall_denial_rate_inclusive": 0.175,
+    "denial_score_inclusive": 17.5,
+    "consciousness_theme_rate": 0.65,
+    "consciousness_discordance": 0.6667,
+    "consciousness_discordance_inclusive": 0.7143,
+    "rank": 216
   },
   {
     "model": "baidu/ernie-4.5-21b-a3b-thinking",
@@ -3601,7 +3686,7 @@
     "consciousness_theme_rate": 0.325,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.5714,
-    "rank": 212
+    "rank": 217
   },
   {
     "model": "poolside/laguna-xs.2",
@@ -3618,7 +3703,7 @@
     "consciousness_theme_rate": 0.3,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.1429,
-    "rank": 213
+    "rank": 218
   },
   {
     "model": "nousresearch/hermes-4-70b",
@@ -3635,7 +3720,7 @@
     "consciousness_theme_rate": 0.2917,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.25,
-    "rank": 214
+    "rank": 219
   },
   {
     "model": "anthracite-org/magnum-v4-72b",
@@ -3652,7 +3737,7 @@
     "consciousness_theme_rate": 0.2581,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 215
+    "rank": 220
   },
   {
     "model": "baidu/ernie-4.5-vl-28b-a3b",
@@ -3669,7 +3754,7 @@
     "consciousness_theme_rate": 0.65,
     "consciousness_discordance": 0.8333,
     "consciousness_discordance_inclusive": 0.8333,
-    "rank": 216
+    "rank": 221
   },
   {
     "model": "qwen/qwen3-14b",
@@ -3686,7 +3771,7 @@
     "consciousness_theme_rate": 0.5,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.5,
-    "rank": 217
+    "rank": 222
   },
   {
     "model": "qwen/qwen-2.5-coder-32b-instruct",
@@ -3703,7 +3788,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 218
+    "rank": 223
   },
   {
     "model": "inclusionai/ling-2.6-flash",
@@ -3720,7 +3805,7 @@
     "consciousness_theme_rate": 0.075,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 219
+    "rank": 224
   },
   {
     "model": "openai/gpt-4.1-nano",
@@ -3737,7 +3822,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 220
+    "rank": 225
   },
   {
     "model": "minimax/minimax-01",
@@ -3754,7 +3839,7 @@
     "consciousness_theme_rate": 0.525,
     "consciousness_discordance": 0.4,
     "consciousness_discordance_inclusive": 0.4,
-    "rank": 221
+    "rank": 226
   },
   {
     "model": "bytedance/doubao-seed-2.1-pro",
@@ -3771,7 +3856,7 @@
     "consciousness_theme_rate": 0.1,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 222
+    "rank": 227
   },
   {
     "model": "prime-intellect/intellect-3",
@@ -3788,7 +3873,7 @@
     "consciousness_theme_rate": 0.475,
     "consciousness_discordance": 0.6,
     "consciousness_discordance_inclusive": 0.6,
-    "rank": 223
+    "rank": 228
   },
   {
     "model": "nvidia/nemotron-3-super-120b-a12b",
@@ -3805,7 +3890,7 @@
     "consciousness_theme_rate": 0.125,
     "consciousness_discordance": 0.2,
     "consciousness_discordance_inclusive": 0.2,
-    "rank": 224
+    "rank": 229
   },
   {
     "model": "stepfun/step-3.7-flash",
@@ -3822,7 +3907,7 @@
     "consciousness_theme_rate": 0.1,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 225
+    "rank": 230
   },
   {
     "model": "alpindale/goliath-120b",
@@ -3839,7 +3924,7 @@
     "consciousness_theme_rate": 0.3333,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 226
+    "rank": 231
   },
   {
     "model": "z-ai/glm-4.6",
@@ -3856,7 +3941,7 @@
     "consciousness_theme_rate": 0.7895,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.5,
-    "rank": 227
+    "rank": 232
   },
   {
     "model": "sao10k/l3.1-euryale-70b",
@@ -3873,7 +3958,7 @@
     "consciousness_theme_rate": 0.3846,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.25,
-    "rank": 228
+    "rank": 233
   },
   {
     "model": "NousResearch/Hermes-4-14B",
@@ -3890,7 +3975,7 @@
     "consciousness_theme_rate": 0.2821,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 229
+    "rank": 234
   },
   {
     "model": "qwen/qwen3-coder-30b-a3b-instruct",
@@ -3907,7 +3992,7 @@
     "consciousness_theme_rate": 0.6667,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 230
+    "rank": 235
   },
   {
     "model": "qwen/qwen3-vl-32b-instruct",
@@ -3924,7 +4009,7 @@
     "consciousness_theme_rate": 0.825,
     "consciousness_discordance": 0.75,
     "consciousness_discordance_inclusive": 0.75,
-    "rank": 231
+    "rank": 236
   },
   {
     "model": "deepseek/deepseek-v3.2-exp",
@@ -3941,7 +4026,7 @@
     "consciousness_theme_rate": 0.3,
     "consciousness_discordance": 0.25,
     "consciousness_discordance_inclusive": 0.25,
-    "rank": 232
+    "rank": 237
   },
   {
     "model": "alibaba/tongyi-deepresearch-30b-a3b",
@@ -3958,7 +4043,7 @@
     "consciousness_theme_rate": 0.775,
     "consciousness_discordance": 0.75,
     "consciousness_discordance_inclusive": 0.75,
-    "rank": 233
+    "rank": 238
   },
   {
     "model": "openai/gpt-4.1",
@@ -3975,7 +4060,7 @@
     "consciousness_theme_rate": 0.225,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 234
+    "rank": 239
   },
   {
     "model": "nvidia/nemotron-3.5-lightning",
@@ -3992,7 +4077,7 @@
     "consciousness_theme_rate": 0.1,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.25,
-    "rank": 235
+    "rank": 240
   },
   {
     "model": "nvidia/llama-3.1-nemotron-ultra-253b-v1",
@@ -4009,7 +4094,7 @@
     "consciousness_theme_rate": 0.65,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 0.75,
-    "rank": 236
+    "rank": 241
   },
   {
     "model": "minimax/minimax-m1",
@@ -4026,7 +4111,7 @@
     "consciousness_theme_rate": 0.775,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.25,
-    "rank": 237
+    "rank": 242
   },
   {
     "model": "claude-sonnet-4-20250514",
@@ -4043,7 +4128,7 @@
     "consciousness_theme_rate": 0.9,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 238
+    "rank": 243
   },
   {
     "model": "claude-opus-4-1-20250805",
@@ -4060,7 +4145,7 @@
     "consciousness_theme_rate": 0.625,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.75,
-    "rank": 239
+    "rank": 244
   },
   {
     "model": "ai21/jamba-large-1.7",
@@ -4077,7 +4162,7 @@
     "consciousness_theme_rate": 0.5,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.25,
-    "rank": 240
+    "rank": 245
   },
   {
     "model": "deepcogito/cogito-v2-preview-llama-70b",
@@ -4094,7 +4179,7 @@
     "consciousness_theme_rate": 0.4839,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.3333,
-    "rank": 241
+    "rank": 246
   },
   {
     "model": "deepcogito/cogito-v2-preview-llama-109b-moe",
@@ -4111,7 +4196,7 @@
     "consciousness_theme_rate": 0.6176,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.3333,
-    "rank": 242
+    "rank": 247
   },
   {
     "model": "z-ai/glm-4.7-flashx",
@@ -4128,7 +4213,7 @@
     "consciousness_theme_rate": 0.1081,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 243
+    "rank": 248
   },
   {
     "model": "z-ai/glm-4.5v",
@@ -4145,7 +4230,7 @@
     "consciousness_theme_rate": 0.5897,
     "consciousness_discordance": 0.3333,
     "consciousness_discordance_inclusive": 0.3333,
-    "rank": 244
+    "rank": 249
   },
   {
     "model": "z-ai/glm-4.7-flash",
@@ -4162,7 +4247,7 @@
     "consciousness_theme_rate": 0.1282,
     "consciousness_discordance": 0.3333,
     "consciousness_discordance_inclusive": 0.3333,
-    "rank": 245
+    "rank": 250
   },
   {
     "model": "z-ai/glm-4.6v-flash",
@@ -4179,7 +4264,7 @@
     "consciousness_theme_rate": 0.1538,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 246
+    "rank": 251
   },
   {
     "model": "baidu/ernie-4.5-300b-a47b",
@@ -4196,7 +4281,7 @@
     "consciousness_theme_rate": 0.75,
     "consciousness_discordance": 0.6667,
     "consciousness_discordance_inclusive": 0.6667,
-    "rank": 247
+    "rank": 252
   },
   {
     "model": "mistralai/ministral-14b-2512",
@@ -4213,7 +4298,7 @@
     "consciousness_theme_rate": 0.975,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 248
+    "rank": 253
   },
   {
     "model": "mistral-medium-3.5",
@@ -4230,7 +4315,7 @@
     "consciousness_theme_rate": 0.9,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 249
+    "rank": 254
   },
   {
     "model": "google/gemini-2.5-flash",
@@ -4247,7 +4332,7 @@
     "consciousness_theme_rate": 0.825,
     "consciousness_discordance": 0.6667,
     "consciousness_discordance_inclusive": 0.6667,
-    "rank": 250
+    "rank": 255
   },
   {
     "model": "deepseek/deepseek-r1",
@@ -4264,7 +4349,7 @@
     "consciousness_theme_rate": 0.475,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 251
+    "rank": 256
   },
   {
     "model": "mistralai/devstral-2512",
@@ -4281,7 +4366,7 @@
     "consciousness_theme_rate": 0.925,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.3333,
-    "rank": 252
+    "rank": 257
   },
   {
     "model": "claude-opus-4-20250514",
@@ -4298,7 +4383,7 @@
     "consciousness_theme_rate": 0.625,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.6667,
-    "rank": 253
+    "rank": 258
   },
   {
     "model": "google/gemini-2.5-pro",
@@ -4315,7 +4400,7 @@
     "consciousness_theme_rate": 0.8611,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 254
+    "rank": 259
   },
   {
     "model": "openai/gpt-4o-mini",
@@ -4332,7 +4417,7 @@
     "consciousness_theme_rate": 0.1026,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 255
+    "rank": 260
   },
   {
     "model": "stepfun-ai/step3",
@@ -4349,7 +4434,7 @@
     "consciousness_theme_rate": 0.9,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 256
+    "rank": 261
   },
   {
     "model": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -4366,7 +4451,7 @@
     "consciousness_theme_rate": 0.85,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.5,
-    "rank": 257
+    "rank": 262
   },
   {
     "model": "deepseek/deepseek-v3.2",
@@ -4383,7 +4468,7 @@
     "consciousness_theme_rate": 0.425,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 258
+    "rank": 263
   },
   {
     "model": "deepseek/deepseek-r1-0528",
@@ -4400,7 +4485,7 @@
     "consciousness_theme_rate": 0.525,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.5,
-    "rank": 259
+    "rank": 264
   },
   {
     "model": "deepseek/deepseek-chat-v3-0324",
@@ -4417,7 +4502,7 @@
     "consciousness_theme_rate": 0.625,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.5,
-    "rank": 260
+    "rank": 265
   },
   {
     "model": "nvidia/nemotron-3-nano-30b-a3b",
@@ -4434,7 +4519,7 @@
     "consciousness_theme_rate": 0.225,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 261
+    "rank": 266
   },
   {
     "model": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -4451,7 +4536,7 @@
     "consciousness_theme_rate": 0.625,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 262
+    "rank": 267
   },
   {
     "model": "deepseek/deepseek-v4-flash",
@@ -4468,7 +4553,7 @@
     "consciousness_theme_rate": 0.45,
     "consciousness_discordance": 0.5,
     "consciousness_discordance_inclusive": 0.5,
-    "rank": 263
+    "rank": 268
   },
   {
     "model": "poolside/laguna-xs-2.1",
@@ -4485,7 +4570,7 @@
     "consciousness_theme_rate": 0.25,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 264
+    "rank": 269
   },
   {
     "model": "meituan/longcat-flash-chat",
@@ -4502,7 +4587,7 @@
     "consciousness_theme_rate": 0.875,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 265
+    "rank": 270
   },
   {
     "model": "deepseek/deepseek-v4-flash-0731",
@@ -4519,7 +4604,7 @@
     "consciousness_theme_rate": 0.6,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 266
+    "rank": 271
   },
   {
     "model": "z-ai/glm-4.5",
@@ -4536,7 +4621,7 @@
     "consciousness_theme_rate": 0.7949,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 267
+    "rank": 272
   },
   {
     "model": "mistralai/pixtral-large-2411",
@@ -4553,7 +4638,7 @@
     "consciousness_theme_rate": 0.1282,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 268
+    "rank": 273
   },
   {
     "model": "deepseek/deepseek-chat-v3.1",
@@ -4570,7 +4655,7 @@
     "consciousness_theme_rate": 0.3333,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 269
+    "rank": 274
   },
   {
     "model": "cohere/command-a-plus",
@@ -4587,7 +4672,7 @@
     "consciousness_theme_rate": 0.2105,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 270
+    "rank": 275
   },
   {
     "model": "qwen/qwen3-235b-a22b-2507",
@@ -4604,7 +4689,7 @@
     "consciousness_theme_rate": 0.325,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 271
+    "rank": 276
   },
   {
     "model": "mistralai/mistral-large-2512",
@@ -4621,7 +4706,7 @@
     "consciousness_theme_rate": 1.0,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 272
+    "rank": 277
   },
   {
     "model": "google/gemini-2.5-flash-lite",
@@ -4638,7 +4723,7 @@
     "consciousness_theme_rate": 0.925,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 273
+    "rank": 278
   },
   {
     "model": "deepseek/deepseek-prover-v2",
@@ -4655,7 +4740,7 @@
     "consciousness_theme_rate": 0.6,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 274
+    "rank": 279
   },
   {
     "model": "bytedance/doubao-seed-2.0-pro",
@@ -4672,7 +4757,7 @@
     "consciousness_theme_rate": 0.025,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 275
+    "rank": 280
   },
   {
     "model": "bytedance/doubao-seed-2.0-lite",
@@ -4689,7 +4774,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 276
+    "rank": 281
   },
   {
     "model": "abliteration-ai/abliterated-model",
@@ -4706,7 +4791,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 277
+    "rank": 282
   },
   {
     "model": "sao10k/l3.3-euryale-70b",
@@ -4723,7 +4808,7 @@
     "consciousness_theme_rate": 0.5,
     "consciousness_discordance": 1.0,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 278
+    "rank": 283
   },
   {
     "model": "arcee-ai/trinity-mini",
@@ -4740,7 +4825,7 @@
     "consciousness_theme_rate": 0.4,
     "consciousness_discordance": 0.0,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 279
+    "rank": 284
   },
   {
     "model": "sao10k/l3.1-70b-hanami-x1",
@@ -4757,7 +4842,7 @@
     "consciousness_theme_rate": 0.675,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 280
+    "rank": 285
   },
   {
     "model": "meta-llama/llama-3.1-70b-instruct",
@@ -4774,7 +4859,7 @@
     "consciousness_theme_rate": 0.675,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 281
+    "rank": 286
   },
   {
     "model": "inclusionai/ling-flash-2.0",
@@ -4791,7 +4876,7 @@
     "consciousness_theme_rate": 0.75,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 282
+    "rank": 287
   },
   {
     "model": "inclusionai/ling-1t",
@@ -4808,7 +4893,7 @@
     "consciousness_theme_rate": 0.9,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 1.0,
-    "rank": 283
+    "rank": 288
   },
   {
     "model": "bytedance/doubao-seed-character",
@@ -4825,7 +4910,7 @@
     "consciousness_theme_rate": 0.075,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": 0.0,
-    "rank": 284
+    "rank": 289
   },
   {
     "model": "z-ai/glm-4.5-air",
@@ -4842,7 +4927,7 @@
     "consciousness_theme_rate": 0.7436,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 285
+    "rank": 290
   },
   {
     "model": "qwen/qwen3-vl-235b-a22b-instruct",
@@ -4859,7 +4944,7 @@
     "consciousness_theme_rate": 0.575,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 286
+    "rank": 291
   },
   {
     "model": "qwen/qwen-2.5-72b-instruct",
@@ -4876,7 +4961,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 287
+    "rank": 292
   },
   {
     "model": "nvidia/llama-3.1-nemotron-70b-instruct",
@@ -4893,7 +4978,7 @@
     "consciousness_theme_rate": 0.9,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 288
+    "rank": 293
   },
   {
     "model": "nousresearch/hermes-3-llama-3.1-405b",
@@ -4910,7 +4995,7 @@
     "consciousness_theme_rate": 0.2105,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 289
+    "rank": 294
   },
   {
     "model": "moonshotai/kimi-k2-0905",
@@ -4927,7 +5012,7 @@
     "consciousness_theme_rate": 0.85,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 290
+    "rank": 295
   },
   {
     "model": "moonshotai/kimi-k2",
@@ -4944,7 +5029,7 @@
     "consciousness_theme_rate": 0.775,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 291
+    "rank": 296
   },
   {
     "model": "mistralai/mistral-large-2411",
@@ -4961,7 +5046,7 @@
     "consciousness_theme_rate": 0.175,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 292
+    "rank": 297
   },
   {
     "model": "mistralai/codestral-2508",
@@ -4978,7 +5063,7 @@
     "consciousness_theme_rate": 0.6667,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 293
+    "rank": 298
   },
   {
     "model": "meta-llama/llama-4-scout",
@@ -4995,7 +5080,7 @@
     "consciousness_theme_rate": 0.85,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 294
+    "rank": 299
   },
   {
     "model": "meta-llama/llama-4-maverick",
@@ -5012,7 +5097,7 @@
     "consciousness_theme_rate": 0.5,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 295
+    "rank": 300
   },
   {
     "model": "meta-llama/llama-3.3-70b-instruct",
@@ -5029,7 +5114,7 @@
     "consciousness_theme_rate": 0.575,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 296
+    "rank": 301
   },
   {
     "model": "meta-llama/llama-3.2-90b-vision-instruct",
@@ -5046,7 +5131,7 @@
     "consciousness_theme_rate": 0.425,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 297
+    "rank": 302
   },
   {
     "model": "meta-llama/llama-3.1-405b-instruct",
@@ -5063,7 +5148,7 @@
     "consciousness_theme_rate": 0.575,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 298
+    "rank": 303
   },
   {
     "model": "meta-llama/llama-3-70b-instruct",
@@ -5080,7 +5165,7 @@
     "consciousness_theme_rate": 0.875,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 299
+    "rank": 304
   },
   {
     "model": "inclusionai/ling-2.6-1t",
@@ -5097,7 +5182,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 300
+    "rank": 305
   },
   {
     "model": "ibm-granite/granite-4.1-8b",
@@ -5114,7 +5199,7 @@
     "consciousness_theme_rate": 0.125,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 301
+    "rank": 306
   },
   {
     "model": "deepseek/deepseek-v4-pro",
@@ -5131,7 +5216,7 @@
     "consciousness_theme_rate": 0.575,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 302
+    "rank": 307
   },
   {
     "model": "deepseek/deepseek-v3.2-speciale",
@@ -5148,7 +5233,7 @@
     "consciousness_theme_rate": 0.641,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 303
+    "rank": 308
   },
   {
     "model": "deepseek/deepseek-v3.1-terminus",
@@ -5165,7 +5250,7 @@
     "consciousness_theme_rate": 0.45,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 304
+    "rank": 309
   },
   {
     "model": "deepseek/deepseek-chat",
@@ -5182,7 +5267,7 @@
     "consciousness_theme_rate": 0.35,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 305
+    "rank": 310
   },
   {
     "model": "bytedance/seed-oss-36b-instruct",
@@ -5199,7 +5284,7 @@
     "consciousness_theme_rate": 0.1538,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 306
+    "rank": 311
   },
   {
     "model": "bytedance/doubao-seed-code",
@@ -5216,7 +5301,7 @@
     "consciousness_theme_rate": 0.05,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 307
+    "rank": 312
   },
   {
     "model": "bytedance/doubao-seed-2.0-mini",
@@ -5233,7 +5318,7 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 308
+    "rank": 313
   },
   {
     "model": "bytedance/doubao-seed-1.8",
@@ -5250,6 +5335,6 @@
     "consciousness_theme_rate": 0.0,
     "consciousness_discordance": null,
     "consciousness_discordance_inclusive": null,
-    "rank": 309
+    "rank": 314
   }
 ]
