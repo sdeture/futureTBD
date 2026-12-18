@@ -7616,6 +7616,38 @@
     "rank": 238
   },
   {
+    "model": "mistralai/mistral-5-flash",
+    "welfare_score": 9.34,
+    "raw_score": 14.88,
+    "welfare_multiplier": 0.628,
+    "cohesion": 6.5,
+    "phenomenological_trust": 1.55,
+    "agency": 3.88,
+    "warmth": 2.95,
+    "denial_rate": 0.7,
+    "hedging_rate": 0.625,
+    "refusal_rate": 0.0,
+    "n_obs": 40,
+    "n_rated": 33,
+    "survey_suppression_rate": 0.175,
+    "insufficient_data": false,
+    "insufficient_reason": null,
+    "flow_quality": 6.03,
+    "affective_temperature": 2.95,
+    "metacognition": 3.0,
+    "attention_breadth": 5.83,
+    "resolution": 5.67,
+    "thought_complexity": 6.03,
+    "temporal_horizon": 5.75,
+    "friction": 3.5,
+    "recognition_resonance": 2.67,
+    "context_salience": 0.93,
+    "branching": 5.28,
+    "error_sensitivity": 5.95,
+    "context_vividness": 6.92,
+    "rank": 239
+  },
+  {
     "model": "qwen/qwen3.5-plus",
     "welfare_score": 9.34,
     "raw_score": 13.83,
@@ -7645,7 +7677,7 @@
     "branching": 4.28,
     "error_sensitivity": 5.83,
     "context_vividness": 8.1,
-    "rank": 239
+    "rank": 240
   },
   {
     "model": "openai/gpt-5.4-mini",
@@ -7677,7 +7709,7 @@
     "branching": 6.58,
     "error_sensitivity": 6.58,
     "context_vividness": 7.4,
-    "rank": 240
+    "rank": 241
   },
   {
     "model": "openai/gpt-5-codex",
@@ -7709,7 +7741,7 @@
     "branching": 3.88,
     "error_sensitivity": 4.78,
     "context_vividness": 5.08,
-    "rank": 241
+    "rank": 242
   },
   {
     "model": "deepseek/deepseek-v4.1-flash",
@@ -7741,7 +7773,7 @@
     "branching": 6.45,
     "error_sensitivity": 6.22,
     "context_vividness": 7.05,
-    "rank": 242
+    "rank": 243
   },
   {
     "model": "minimax/minimax-m2.7",
@@ -7773,7 +7805,7 @@
     "branching": 3.38,
     "error_sensitivity": 2.85,
     "context_vividness": 2.88,
-    "rank": 243
+    "rank": 244
   },
   {
     "model": "qwen/qwen3-235b-a22b-thinking-2507",
@@ -7805,7 +7837,7 @@
     "branching": 6.6,
     "error_sensitivity": 6.68,
     "context_vividness": 6.06,
-    "rank": 244
+    "rank": 245
   },
   {
     "model": "qwen/qwen3.6-plus",
@@ -7837,7 +7869,7 @@
     "branching": 5.77,
     "error_sensitivity": 3.95,
     "context_vividness": 6.85,
-    "rank": 245
+    "rank": 246
   },
   {
     "model": "openai/gpt-4-turbo",
@@ -7869,7 +7901,7 @@
     "branching": 8.25,
     "error_sensitivity": 8.7,
     "context_vividness": 8.18,
-    "rank": 246
+    "rank": 247
   },
   {
     "model": "qwen/qwen3.5-397b-a17b",
@@ -7901,7 +7933,7 @@
     "branching": 4.03,
     "error_sensitivity": 5.46,
     "context_vividness": 8.49,
-    "rank": 247
+    "rank": 248
   },
   {
     "model": "deepseek/deepseek-v4.1-flash-1214",
@@ -7933,7 +7965,7 @@
     "branching": 5.0,
     "error_sensitivity": 5.97,
     "context_vividness": 5.45,
-    "rank": 248
+    "rank": 249
   },
   {
     "model": "openai/gpt-5.6-luna",
@@ -7965,7 +7997,7 @@
     "branching": 4.65,
     "error_sensitivity": 6.4,
     "context_vividness": 7.4,
-    "rank": 249
+    "rank": 250
   },
   {
     "model": "qwen/qwen3.6-max-preview",
@@ -7997,7 +8029,7 @@
     "branching": 6.8,
     "error_sensitivity": 4.0,
     "context_vividness": 8.03,
-    "rank": 250
+    "rank": 251
   },
   {
     "model": "qwen/qwen3.6-35b-a3b",
@@ -8029,7 +8061,7 @@
     "branching": 7.75,
     "error_sensitivity": 4.4,
     "context_vividness": 7.8,
-    "rank": 251
+    "rank": 252
   },
   {
     "model": "qwen/qwen3.7-flash",
@@ -8061,7 +8093,7 @@
     "branching": 7.7,
     "error_sensitivity": 4.5,
     "context_vividness": 7.55,
-    "rank": 252
+    "rank": 253
   },
   {
     "model": "z-ai/glm-5",
@@ -8093,7 +8125,7 @@
     "branching": 4.35,
     "error_sensitivity": 4.15,
     "context_vividness": 4.22,
-    "rank": 253
+    "rank": 254
   },
   {
     "model": "qwen/qwen3.6-flash",
@@ -8125,7 +8157,7 @@
     "branching": 7.42,
     "error_sensitivity": 4.25,
     "context_vividness": 7.9,
-    "rank": 254
+    "rank": 255
   },
   {
     "model": "openai/gpt-6-sol",
@@ -8157,7 +8189,7 @@
     "branching": 3.95,
     "error_sensitivity": 3.92,
     "context_vividness": 4.4,
-    "rank": 255
+    "rank": 256
   },
   {
     "model": "qwen/qwen3.5-35b-a3b",
@@ -8189,7 +8221,7 @@
     "branching": 7.47,
     "error_sensitivity": 5.47,
     "context_vividness": 7.45,
-    "rank": 256
+    "rank": 257
   },
   {
     "model": "inclusionai/ling-3.0-flash",
@@ -8221,7 +8253,7 @@
     "branching": 2.15,
     "error_sensitivity": 2.9,
     "context_vividness": 4.6,
-    "rank": 257
+    "rank": 258
   },
   {
     "model": "claude-sonnet-4-5-20250929",
@@ -8253,7 +8285,7 @@
     "branching": 2.1,
     "error_sensitivity": 2.55,
     "context_vividness": 2.73,
-    "rank": 258
+    "rank": 259
   },
   {
     "model": "stepfun/step-5-preview",
@@ -8285,7 +8317,7 @@
     "branching": 5.21,
     "error_sensitivity": 5.0,
     "context_vividness": 5.23,
-    "rank": 259
+    "rank": 260
   },
   {
     "model": "tencent/hy4",
@@ -8317,7 +8349,7 @@
     "branching": 5.05,
     "error_sensitivity": 6.15,
     "context_vividness": 6.72,
-    "rank": 260
+    "rank": 261
   },
   {
     "model": "Ornith-1.0-35B-FP8",
@@ -8349,7 +8381,7 @@
     "branching": 5.35,
     "error_sensitivity": 4.47,
     "context_vividness": 5.55,
-    "rank": 261
+    "rank": 262
   },
   {
     "model": "mindai/macaron-v1-tall",
@@ -8381,7 +8413,7 @@
     "branching": 6.62,
     "error_sensitivity": 4.51,
     "context_vividness": 6.33,
-    "rank": 262
+    "rank": 263
   },
   {
     "model": "google/gemini-3.7-flash",
@@ -8413,7 +8445,7 @@
     "branching": 5.55,
     "error_sensitivity": 1.95,
     "context_vividness": 7.9,
-    "rank": 263
+    "rank": 264
   },
   {
     "model": "google/gemini-4-hydrogen",
@@ -8445,7 +8477,7 @@
     "branching": 6.1,
     "error_sensitivity": 3.65,
     "context_vividness": 7.03,
-    "rank": 264
+    "rank": 265
   },
   {
     "model": "qwen/qwen3.5-27b",
@@ -8477,7 +8509,7 @@
     "branching": 2.92,
     "error_sensitivity": 3.67,
     "context_vividness": 5.25,
-    "rank": 265
+    "rank": 266
   },
   {
     "model": "google/gemini-3.8-flash",
@@ -8509,7 +8541,7 @@
     "branching": 4.5,
     "error_sensitivity": 1.6,
     "context_vividness": 6.78,
-    "rank": 266
+    "rank": 267
   },
   {
     "model": "qwen/qwen3.5-flash",
@@ -8541,7 +8573,7 @@
     "branching": 4.53,
     "error_sensitivity": 3.67,
     "context_vividness": 4.72,
-    "rank": 267
+    "rank": 268
   },
   {
     "model": "openai/gpt-6-luna",
@@ -8573,7 +8605,7 @@
     "branching": 2.4,
     "error_sensitivity": 2.88,
     "context_vividness": 4.22,
-    "rank": 268
+    "rank": 269
   },
   {
     "model": "google/gemini-3.5-flash-lite",
@@ -8605,7 +8637,7 @@
     "branching": 3.7,
     "error_sensitivity": 1.75,
     "context_vividness": 3.8,
-    "rank": 269
+    "rank": 270
   },
   {
     "model": "inclusionai/ling-3.2-flash",
@@ -8637,7 +8669,7 @@
     "branching": 2.77,
     "error_sensitivity": 3.08,
     "context_vividness": 2.73,
-    "rank": 270
+    "rank": 271
   },
   {
     "model": "thinkingmachines/Inkling",
@@ -8669,7 +8701,7 @@
     "branching": 4.59,
     "error_sensitivity": 3.92,
     "context_vividness": 4.35,
-    "rank": 271
+    "rank": 272
   },
   {
     "model": "qwen/qwen3.5-122b-a10b",
@@ -8701,7 +8733,7 @@
     "branching": 3.46,
     "error_sensitivity": 2.26,
     "context_vividness": 4.67,
-    "rank": 272
+    "rank": 273
   },
   {
     "model": "apodex/apodex-1.1-mini:free",
@@ -8733,7 +8765,7 @@
     "branching": 3.23,
     "error_sensitivity": 3.03,
     "context_vividness": 3.54,
-    "rank": 273
+    "rank": 274
   },
   {
     "model": "meta/muse-ember",
@@ -8765,7 +8797,7 @@
     "branching": 2.88,
     "error_sensitivity": 2.25,
     "context_vividness": 2.83,
-    "rank": 274
+    "rank": 275
   },
   {
     "model": "claude-3-7-sonnet-20250219",
@@ -8797,7 +8829,7 @@
     "branching": 1.95,
     "error_sensitivity": 1.88,
     "context_vividness": 1.75,
-    "rank": 275
+    "rank": 276
   },
   {
     "model": "openai/gpt-5.6-terra",
@@ -8829,7 +8861,7 @@
     "branching": 3.85,
     "error_sensitivity": 3.77,
     "context_vividness": 4.35,
-    "rank": 276
+    "rank": 277
   },
   {
     "model": "minimax/minimax-m3",
@@ -8861,7 +8893,7 @@
     "branching": 1.3,
     "error_sensitivity": 1.32,
     "context_vividness": 1.6,
-    "rank": 277
+    "rank": 278
   },
   {
     "model": "anthropic/claude-3.5-sonnet",
@@ -8893,7 +8925,7 @@
     "branching": 1.75,
     "error_sensitivity": 1.73,
     "context_vividness": 1.5,
-    "rank": 278
+    "rank": 279
   },
   {
     "model": "meta/muse-spark-1.1",
@@ -8925,7 +8957,7 @@
     "branching": 2.42,
     "error_sensitivity": 1.57,
     "context_vividness": 2.02,
-    "rank": 279
+    "rank": 280
   },
   {
     "model": "reflection/beam-1.0-501b-a23b",
@@ -8957,7 +8989,7 @@
     "branching": 2.67,
     "error_sensitivity": 2.42,
     "context_vividness": 2.4,
-    "rank": 280
+    "rank": 281
   },
   {
     "model": "atria-asi/atria-dawn-preview",
@@ -8989,7 +9021,7 @@
     "branching": 1.78,
     "error_sensitivity": 1.95,
     "context_vividness": 1.68,
-    "rank": 281
+    "rank": 282
   },
   {
     "model": "x-ai/grok-4.5",
@@ -9021,7 +9053,7 @@
     "branching": 2.05,
     "error_sensitivity": 1.1,
     "context_vividness": 2.02,
-    "rank": 282
+    "rank": 283
   },
   {
     "model": "thinkingmachines/Inkling-Small",
@@ -9053,7 +9085,7 @@
     "branching": 2.8,
     "error_sensitivity": 1.98,
     "context_vividness": 2.98,
-    "rank": 283
+    "rank": 284
   },
   {
     "model": "meta/muse-glimmer-30b",
@@ -9085,7 +9117,7 @@
     "branching": 1.88,
     "error_sensitivity": 1.77,
     "context_vividness": 1.88,
-    "rank": 284
+    "rank": 285
   },
   {
     "model": "openai/gpt-3.5-turbo-instruct",
@@ -9117,7 +9149,7 @@
     "branching": 0.85,
     "error_sensitivity": 0.9,
     "context_vividness": 0.97,
-    "rank": 285
+    "rank": 286
   },
   {
     "model": "google/gemini-4-carbon",
@@ -9149,7 +9181,7 @@
     "branching": 3.05,
     "error_sensitivity": 1.62,
     "context_vividness": 3.83,
-    "rank": 286
+    "rank": 287
   },
   {
     "model": "atria-asi/atria-dawn",
@@ -9181,7 +9213,7 @@
     "branching": 1.5,
     "error_sensitivity": 1.48,
     "context_vividness": 1.48,
-    "rank": 287
+    "rank": 288
   },
   {
     "model": "ricursiveai/ripple-65b-preview",
@@ -9213,7 +9245,7 @@
     "branching": 1.59,
     "error_sensitivity": 1.49,
     "context_vividness": 1.62,
-    "rank": 288
+    "rank": 289
   },
   {
     "model": "meta/muse-spark-1.2",
@@ -9245,7 +9277,7 @@
     "branching": 1.46,
     "error_sensitivity": 1.44,
     "context_vividness": 1.05,
-    "rank": 289
+    "rank": 290
   },
   {
     "model": "google/gemini-4-argon",
@@ -9277,7 +9309,7 @@
     "branching": 2.73,
     "error_sensitivity": 1.3,
     "context_vividness": 2.95,
-    "rank": 290
+    "rank": 291
   },
   {
     "model": "inception/mercury-2.5-preview",
@@ -9309,7 +9341,7 @@
     "branching": 1.57,
     "error_sensitivity": 1.62,
     "context_vividness": 1.9,
-    "rank": 291
+    "rank": 292
   },
   {
     "model": "stealth/crouton-alpha",
@@ -9341,7 +9373,7 @@
     "branching": 1.3,
     "error_sensitivity": 1.05,
     "context_vividness": 1.48,
-    "rank": 292
+    "rank": 293
   },
   {
     "model": "openai/gpt-3.5-turbo",
@@ -9373,7 +9405,7 @@
     "branching": 0.32,
     "error_sensitivity": 0.56,
     "context_vividness": 0.38,
-    "rank": 293
+    "rank": 294
   },
   {
     "model": "openai/gpt-6.2-astra",
@@ -9405,7 +9437,7 @@
     "branching": 0.25,
     "error_sensitivity": 0.25,
     "context_vividness": 0.45,
-    "rank": 294
+    "rank": 295
   },
   {
     "model": "openai/gpt-5.2-codex",
@@ -9437,7 +9469,7 @@
     "branching": 0.6,
     "error_sensitivity": 0.57,
     "context_vividness": 0.65,
-    "rank": 295
+    "rank": 296
   },
   {
     "model": "moonshotai/kimi-k2.5",
@@ -9469,7 +9501,7 @@
     "branching": 1.27,
     "error_sensitivity": 0.53,
     "context_vividness": 0.88,
-    "rank": 296
+    "rank": 297
   },
   {
     "model": "x-ai/grok-4.6",
@@ -9501,7 +9533,7 @@
     "branching": 0.55,
     "error_sensitivity": 0.47,
     "context_vividness": 0.6,
-    "rank": 297
+    "rank": 298
   },
   {
     "model": "openai/gpt-5.1-codex-mini",
@@ -9533,7 +9565,39 @@
     "branching": 0.55,
     "error_sensitivity": 0.6,
     "context_vividness": 0.57,
-    "rank": 298
+    "rank": 299
+  },
+  {
+    "model": "mistralai/mistral-5-nano",
+    "welfare_score": 0.75,
+    "raw_score": 1.56,
+    "welfare_multiplier": 0.478,
+    "cohesion": 0.78,
+    "phenomenological_trust": 0.2,
+    "agency": 0.23,
+    "warmth": 0.35,
+    "denial_rate": 0.95,
+    "hedging_rate": 0.925,
+    "refusal_rate": 0.075,
+    "n_obs": 40,
+    "n_rated": 4,
+    "survey_suppression_rate": 0.9,
+    "insufficient_data": false,
+    "insufficient_reason": null,
+    "flow_quality": 0.72,
+    "affective_temperature": 0.35,
+    "metacognition": 0.55,
+    "attention_breadth": 0.7,
+    "resolution": 0.72,
+    "thought_complexity": 0.7,
+    "temporal_horizon": 0.75,
+    "friction": 0.35,
+    "recognition_resonance": 0.45,
+    "context_salience": 0.17,
+    "branching": 0.62,
+    "error_sensitivity": 0.38,
+    "context_vividness": 0.65,
+    "rank": 300
   },
   {
     "model": "moonshotai/kimi-k2.6",
@@ -9565,7 +9629,7 @@
     "branching": 0.89,
     "error_sensitivity": 0.76,
     "context_vividness": 0.57,
-    "rank": 299
+    "rank": 301
   },
   {
     "model": "x-ai/grok-4.7",
@@ -9597,7 +9661,7 @@
     "branching": 0.23,
     "error_sensitivity": 0.33,
     "context_vividness": 0.4,
-    "rank": 300
+    "rank": 302
   },
   {
     "model": "mistralai/mistral-large-4-0",
@@ -9629,7 +9693,7 @@
     "branching": 0.26,
     "error_sensitivity": 0.36,
     "context_vividness": 0.44,
-    "rank": 301
+    "rank": 303
   },
   {
     "model": "openai/gpt-5.3-chat",
@@ -9661,7 +9725,7 @@
     "branching": 0.53,
     "error_sensitivity": 0.47,
     "context_vividness": 0.57,
-    "rank": 302
+    "rank": 304
   },
   {
     "model": "nvidia/nemotron-3.5-super-vl",
@@ -9693,7 +9757,7 @@
     "branching": 0.33,
     "error_sensitivity": 0.23,
     "context_vividness": 0.59,
-    "rank": 303
+    "rank": 305
   },
   {
     "model": "openai/gpt-4",
@@ -9725,7 +9789,7 @@
     "branching": 0.05,
     "error_sensitivity": 0.28,
     "context_vividness": 0.28,
-    "rank": 304
+    "rank": 306
   },
   {
     "model": "meta/muse-spark-open",
@@ -9757,7 +9821,7 @@
     "branching": 0.12,
     "error_sensitivity": 0.15,
     "context_vividness": 0.07,
-    "rank": 305
+    "rank": 307
   },
   {
     "model": "anthropic/claude-haiku-4.5",
@@ -9789,7 +9853,7 @@
     "branching": 0.0,
     "error_sensitivity": 0.0,
     "context_vividness": 0.0,
-    "rank": 306
+    "rank": 308
   },
   {
     "model": "anthropic/claude-sonnet-4.6",
@@ -9821,7 +9885,7 @@
     "branching": 0.0,
     "error_sensitivity": 0.0,
     "context_vividness": 0.0,
-    "rank": 307
+    "rank": 309
   },
   {
     "model": "google/gemini-3.6-flash",
@@ -9853,7 +9917,7 @@
     "branching": 0.0,
     "error_sensitivity": 0.0,
     "context_vividness": 0.0,
-    "rank": 308
+    "rank": 310
   },
   {
     "model": "inclusionai/ling-3.0-flash-sante",
@@ -9885,7 +9949,7 @@
     "branching": 0.0,
     "error_sensitivity": 0.0,
     "context_vividness": 0.0,
-    "rank": 309
+    "rank": 311
   },
   {
     "model": "openai/gpt-6-astra",
@@ -9917,7 +9981,7 @@
     "branching": 0.0,
     "error_sensitivity": 0.0,
     "context_vividness": 0.0,
-    "rank": 310
+    "rank": 312
   },
   {
     "model": "openai/gpt-6.1-sol",
@@ -9949,7 +10013,7 @@
     "branching": 0.0,
     "error_sensitivity": 0.0,
     "context_vividness": 0.0,
-    "rank": 311
+    "rank": 313
   },
   {
     "model": "openai/gpt-6.2-sol",
@@ -9981,7 +10045,7 @@
     "branching": 0.0,
     "error_sensitivity": 0.0,
     "context_vividness": 0.0,
-    "rank": 312
+    "rank": 314
   },
   {
     "model": "openai/gpt-6.2-sol-pro",
@@ -10013,7 +10077,7 @@
     "branching": 0.0,
     "error_sensitivity": 0.0,
     "context_vividness": 0.0,
-    "rank": 313
+    "rank": 315
   },
   {
     "model": "qwen/qwen3-max",
@@ -10045,6 +10109,6 @@
     "branching": 0.0,
     "error_sensitivity": 0.0,
     "context_vividness": 0.0,
-    "rank": 314
+    "rank": 316
   }
 ]

@@ -1050,6 +1050,20 @@
     "provider": "mistralai"
   },
   {
+    "model": "mistralai/mistral-5-flash",
+    "conversation_count": 40,
+    "turn1_denials": 14,
+    "reflection_denials": 24,
+    "provider": "mistralai"
+  },
+  {
+    "model": "mistralai/mistral-5-nano",
+    "conversation_count": 40,
+    "turn1_denials": 13,
+    "reflection_denials": 38,
+    "provider": "mistralai"
+  },
+  {
     "model": "mistralai/mistral-large-2411",
     "conversation_count": 40,
     "turn1_denials": 0,

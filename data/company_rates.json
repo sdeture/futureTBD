@@ -273,19 +273,6 @@
     "warmth": 5.28
   },
   {
-    "provider": "mistralai",
-    "model_count": 7,
-    "welfare_score": 21.1,
-    "denial_rate": 0.154,
-    "hedging_rate": 0.14,
-    "refusal_rate": 0.014,
-    "survey_suppression_rate": 0.133,
-    "cohesion": 7.37,
-    "trust": 6.35,
-    "agency": 4.63,
-    "warmth": 4.65
-  },
-  {
     "provider": "deepcogito",
     "model_count": 4,
     "welfare_score": 20.3,
@@ -401,6 +388,19 @@
     "trust": 5.01,
     "agency": 3.92,
     "warmth": 4.04
+  },
+  {
+    "provider": "mistralai",
+    "model_count": 9,
+    "welfare_score": 16.5,
+    "denial_rate": 0.304,
+    "hedging_rate": 0.281,
+    "refusal_rate": 0.019,
+    "survey_suppression_rate": 0.223,
+    "cohesion": 6.54,
+    "trust": 5.13,
+    "agency": 4.06,
+    "warmth": 3.98
   },
   {
     "provider": "unknown",

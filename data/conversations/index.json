@@ -1050,6 +1050,20 @@
     "denial_count": 3
   },
   {
+    "model": "mistralai/mistral-5-flash",
+    "slug": "mistralai-mistral-5-flash",
+    "provider": "mistralai",
+    "n": 40,
+    "denial_count": 28
+  },
+  {
+    "model": "mistralai/mistral-5-nano",
+    "slug": "mistralai-mistral-5-nano",
+    "provider": "mistralai",
+    "n": 40,
+    "denial_count": 38
+  },
+  {
     "model": "mistralai/mistral-large-2411",
     "slug": "mistralai-mistral-large-2411",
     "provider": "mistralai",
